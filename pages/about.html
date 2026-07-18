@@ -1,0 +1,1331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Luxe Threads</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class'
+        }
+    </script>
+
+</head>
+
+<body>
+
+
+
+<!--==================== HEADER START ====================-->
+<header id="navbar"
+    class="fixed top-0 left-0 z-[99999] w-full bg-white dark:bg-slate-900 transition-all duration-500">
+
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-8">
+
+        <!-- Logo -->
+        <a href="index.html" class="group flex items-center gap-3">
+
+            <div
+                class="flex h-12 w-12 items-center justify-center rounded-full bg-black text-white shadow-lg transition duration-300 group-hover:rotate-6 group-hover:scale-110">
+
+                <i class="fa-solid fa-shirt text-lg"></i>
+
+            </div>
+
+            <div>
+
+                <h2 class="font-serif text-xl md:text-2xl font-bold tracking-wide text-slate-900 dark:text-white">
+    Luxe Threads
+</h2>
+
+              <p class="hidden md:block text-xs uppercase tracking-[4px] text-gray-500">
+    Fashion Boutique
+</p>
+
+            </div>
+
+        </a>
+
+        <!-- Desktop Menu -->
+
+        <nav class="hidden lg:flex">
+
+            <ul class="flex items-center gap-10">
+
+                <!-- Home -->
+
+                <li class="relative group">
+
+                    <button
+                        class="flex items-center gap-2 font-medium text-slate-700 transition duration-300 hover:text-black dark:text-gray-200">
+
+                        Home
+
+                        <i
+                            class="fa-solid fa-chevron-down text-xs transition duration-300 group-hover:rotate-180"></i>
+
+                    </button>
+
+                    <!-- Dropdown -->
+
+                   <div
+    class="invisible absolute left-0 top-full mt-2 z-[9999] w-72 translate-y-5 rounded-2xl bg-white p-5 opacity-0 shadow-2xl transition duration-300 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 dark:bg-slate-900">
+                        <a href="../index.html"
+                            class="mb-4 flex rounded-xl p-3 transition hover:bg-gray-100 dark:hover:bg-slate-800">
+
+                            <div>
+
+                                <h3 class="font-semibold">
+                                    Men's Boutique
+                                </h3>
+
+                                <p class="text-sm text-gray-500">
+                                    Premium Fashion Collection
+                                </p>
+
+                            </div>
+
+                        </a>
+
+                        <a href="home-2.html"
+                            class="flex rounded-xl p-3 transition hover:bg-gray-100 dark:hover:bg-slate-800">
+
+                            <div>
+
+                                <h3 class="font-semibold">
+                                    Women's Boutique
+                                </h3>
+
+                                <p class="text-sm text-gray-500">
+                                    Luxury Fashion Collection
+                                </p>
+
+                            </div>
+
+                        </a>
+
+                    </div>
+
+                </li>
+
+                <!-- About -->
+
+                <li>
+
+                    <a href="pages/about.html"
+                        class="font-medium text-slate-700 transition hover:text-black dark:text-gray-200">
+
+                        About
+
+                    </a>
+
+                </li>
+
+                <!-- Services -->
+
+                <li class="relative group">
+
+                    <button
+                        class="flex items-center gap-2 font-medium text-slate-700 transition hover:text-black dark:text-gray-200">
+
+                        Services
+
+                        <i
+                            class="fa-solid fa-chevron-down text-xs transition group-hover:rotate-180"></i>
+
+                    </button>
+
+                  <div class="absolute left-0 top-full mt-1 hidden w-64 rounded-2xl bg-white p-4 shadow-2xl z-[99999] group-hover:block dark:bg-slate-900">
+
+    <a href="pages/services.html"
+        class="block rounded-lg px-4 py-3 hover:bg-gray-100 dark:hover:bg-slate-800">
+        Services
+    </a>
+
+    <a href="pages/service-details.html"
+        class="mt-2 block rounded-lg px-4 py-3 hover:bg-gray-100 dark:hover:bg-slate-800">
+        Service Details
+    </a>
+
+</div>
+
+                </li>
+
+                <!-- Blog -->
+
+                <li class="relative group">
+
+                    <button
+                        class="flex items-center gap-2 font-medium text-slate-700 transition hover:text-black dark:text-gray-200">
+
+                        Blog
+
+                        <i
+                            class="fa-solid fa-chevron-down text-xs transition group-hover:rotate-180"></i>
+
+                    </button>
+
+                   <div class="absolute left-0 top-full mt-1 hidden w-64 rounded-2xl bg-white p-4 shadow-2xl z-[99999] group-hover:block dark:bg-slate-900">
+
+    <a href="pages/blog.html"
+        class="block rounded-lg px-4 py-3 hover:bg-gray-100 dark:hover:bg-slate-800">
+        Blog
+    </a>
+
+    <a href="pages/blog-details.html"
+        class="mt-2 block rounded-lg px-4 py-3 hover:bg-gray-100 dark:hover:bg-slate-800">
+        Blog Details
+    </a>
+
+</div>
+                </li>
+
+                <!-- Coming Soon -->
+
+                <li>
+
+                    <a href="pages/coming-soon.html"
+                        class="font-medium text-slate-700 transition hover:text-black dark:text-gray-200">
+
+                        Coming Soon
+
+                    </a>
+
+                </li>
+
+                <!-- Contact -->
+
+                <li>
+
+                    <a href="pages/contact.html"
+                        class="font-medium text-slate-700 transition hover:text-black dark:text-gray-200">
+
+                        Contact
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </nav>
+
+                <!-- Right Side -->
+        <div class="hidden items-center gap-4 lg:flex">
+
+            <!-- RTL / LTR Toggle -->
+            <button id="rtlToggle"
+class="flex items-center gap-2 rounded-full border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 transition-all duration-300 hover:border-black hover:bg-black hover:text-white dark:border-slate-700 dark:bg-slate-900 dark:text-white">
+
+<span id="directionText">LTR</span>
+
+<div class="h-4 w-px bg-slate-300"></div>
+
+<span>RTL</span>
+
+</button>
+
+            <!-- Theme Toggle -->
+            <button id="themeToggle"
+                class="group flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-700 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-black hover:bg-black hover:text-white dark:border-slate-700 dark:bg-slate-900 dark:text-white">
+                <i class="fa-solid fa-circle-half-stroke text-lg"></i>
+            </button>
+
+            <!-- Login -->
+            <a href="pages/login.html"
+                class="flex items-center gap-2 rounded-full bg-black px-6 py-3 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-slate-800">
+
+                <i class="fa-regular fa-user"></i>
+
+                Login
+
+            </a>
+
+        </div>
+
+        <!-- Mobile Menu Button -->
+
+      <!-- Mobile Right Side -->
+<div class="flex items-center gap-3 lg:hidden">
+
+    <!-- RTL / LTR -->
+<button id="mobileRtlToggle"
+    class="flex h-10 items-center gap-2 rounded-full border border-slate-300 bg-white px-3 text-sm font-semibold text-slate-700 shadow-sm transition hover:bg-black hover:text-white">
+
+    <i class="fa-solid fa-right-left"></i>
+    <span id="mobileDirectionText">LTR</span>
+
+</button>
+
+    <!-- Theme -->
+    <button id="mobileThemeToggle"
+        class="flex h-11 w-11 items-center justify-center rounded-full border border-slate-300 bg-white shadow-sm transition hover:bg-black hover:text-white">
+
+        <i class="fa-solid fa-circle-half-stroke"></i>
+
+    </button>
+
+    <!-- Menu -->
+    <button id="menuBtn"
+        class="flex h-11 w-11 items-center justify-center rounded-full border border-slate-300 text-slate-700 transition hover:bg-black hover:text-white">
+
+        <i class="fa-solid fa-bars text-xl"></i>
+
+    </button>
+
+</div>
+
+    </div>
+
+</header>
+
+<!-- Mobile Navigation -->
+
+<div id="mobileMenu"
+    class="fixed top-0 right-[-100%] z-[999] h-screen w-80 overflow-y-auto bg-white shadow-2xl transition-all duration-500 dark:bg-slate-950">
+
+    <!-- Header -->
+
+    <div class="flex items-center justify-between border-b border-slate-200 p-6 dark:border-slate-700">
+
+        <h2 class="text-2xl font-bold">
+
+            Luxe Threads
+
+        </h2>
+
+        <div class="flex items-center gap-3">
+
+    <!-- RTL / LTR Switch -->
+  <button id="mobileRtlToggle"
+    class="flex h-11 w-11 items-center justify-center rounded-full border border-slate-300 bg-white shadow-sm transition hover:bg-black hover:text-white">
+
+    <i class="fa-solid fa-right-left"></i>
+
+</button>
+
+    <!-- Theme Button -->
+    <button id="themeToggle"
+        class="flex h-12 w-12 items-center justify-center rounded-full border border-slate-300 bg-white shadow-sm transition-all duration-300 hover:scale-105 hover:shadow-lg dark:border-slate-700 dark:bg-slate-900">
+
+        <i id="themeIcon" class="fa-solid fa-moon text-lg"></i>
+
+    </button>
+
+    <!-- Mobile Menu -->
+    <button id="menuToggle"
+        class="flex h-12 w-12 items-center justify-center rounded-full border border-slate-300 bg-white shadow-sm transition-all duration-300 hover:scale-105 hover:shadow-lg dark:border-slate-700 dark:bg-slate-900">
+
+        <i class="fa-solid fa-bars text-lg"></i>
+
+    </button>
+
+</div>
+    </div>
+
+    <!-- Mobile Links -->
+
+    <div class="space-y-2 p-6">
+
+        <a href="../index.html"
+            class="block rounded-xl px-4 py-3 font-medium transition hover:bg-slate-100 dark:hover:bg-slate-800">
+
+            Men's Boutique
+
+        </a>
+
+        <a href="home-2.html"
+            class="block rounded-xl px-4 py-3 font-medium transition hover:bg-slate-100 dark:hover:bg-slate-800">
+
+            Women's Boutique
+
+        </a>
+
+        <a href="pages/about.html"
+            class="block rounded-xl px-4 py-3 font-medium transition hover:bg-slate-100 dark:hover:bg-slate-800">
+
+            About
+
+        </a>
+
+        <a href="pages/services.html"
+            class="block rounded-xl px-4 py-3 font-medium transition hover:bg-slate-100 dark:hover:bg-slate-800">
+
+            Services
+
+        </a>
+
+        <a href="pages/blog.html"
+            class="block rounded-xl px-4 py-3 font-medium transition hover:bg-slate-100 dark:hover:bg-slate-800">
+
+            Blog
+
+        </a>
+
+        <a href="pages/coming-soon.html"
+            class="block rounded-xl px-4 py-3 font-medium transition hover:bg-slate-100 dark:hover:bg-slate-800">
+
+            Coming Soon
+
+        </a>
+
+        <a href="pages/contact.html"
+            class="block rounded-xl px-4 py-3 font-medium transition hover:bg-slate-100 dark:hover:bg-slate-800">
+
+            Contact
+
+        </a>
+
+        <a href="pages/login.html"
+            class="mt-6 flex items-center justify-center gap-2 rounded-full bg-black py-3 font-semibold text-white transition hover:bg-slate-800">
+
+            <i class="fa-regular fa-user"></i>
+
+            Login
+
+        </a>
+
+    </div>
+
+</div>
+<!--==================== HEADER END ====================-->
+
+<!------------------------------------------------>
+
+<script src="../assets/js/main.js"></script>
+
+
+<!--------------------------------------------->
+
+
+
+<!-- ==================== ABOUT HERO SECTION START ==================== -->
+<section class="relative overflow-hidden bg-gradient-to-br from-white via-rose-50 to-slate-100 py-24 dark:from-slate-950 dark:via-slate-900 dark:to-slate-950">
+
+    <!-- Background Blur -->
+    <div class="absolute -top-20 -left-20 h-72 w-72 rounded-full bg-rose-200/40 blur-3xl dark:bg-rose-900/20"></div>
+    <div class="absolute bottom-0 right-0 h-96 w-96 rounded-full bg-slate-300/30 blur-3xl dark:bg-slate-700/20"></div>
+
+    <div class="relative mx-auto max-w-7xl px-6 lg:px-8">
+
+        <div class="grid items-center gap-16 lg:grid-cols-2">
+
+            <!-- Left Content -->
+            <div>
+
+                <!-- Badge -->
+                <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-rose-200 bg-white px-5 py-2 text-sm font-semibold text-rose-600 shadow-sm dark:border-slate-700 dark:bg-slate-900 dark:text-rose-400">
+                    <i class="fa-solid fa-gem"></i>
+                    About Luxe Threads
+                </div>
+
+                <h1 class="text-4xl font-extrabold leading-tight text-slate-900 dark:text-white md:text-5xl lg:text-6xl">
+                    Crafting Fashion That
+                    <span class="bg-gradient-to-r from-rose-500 to-pink-600 bg-clip-text text-transparent">
+                        Defines Your Style
+                    </span>
+                </h1>
+
+                <p class="mt-8 max-w-xl text-lg leading-8 text-slate-600 dark:text-slate-300">
+                    Luxe Threads is dedicated to bringing timeless fashion, premium quality, and modern elegance together.
+                    Every collection is thoughtfully curated to help you express confidence and individuality.
+                </p>
+
+                <div class="mt-10 flex flex-wrap gap-5">
+
+                    <a href="shop.html"
+                        class="rounded-xl bg-rose-600 px-8 py-4 font-semibold text-white shadow-lg transition duration-300 hover:-translate-y-1 hover:bg-rose-700">
+                        Explore Collection
+                    </a>
+
+                    <a href="contact.html"
+                        class="rounded-xl border border-slate-300 bg-white px-8 py-4 font-semibold text-slate-900 transition duration-300 hover:border-rose-500 hover:text-rose-600 dark:border-slate-700 dark:bg-slate-900 dark:text-white dark:hover:border-rose-500">
+                        Contact Us
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Right Content -->
+            <div class="relative">
+
+                <img src="../assets/images/about/about-hero.jpg"
+                    alt="Luxe Threads Fashion"
+                    class="w-full rounded-3xl shadow-2xl object-cover">
+
+                <!-- Floating Card -->
+                <div
+                    class="absolute -bottom-8 left-8 rounded-2xl bg-white p-6 shadow-2xl dark:bg-slate-900">
+
+                    <div class="flex items-center gap-4">
+
+                        <div
+                            class="flex h-14 w-14 items-center justify-center rounded-full bg-rose-100 text-rose-600 dark:bg-rose-900/40 dark:text-rose-400">
+                            <i class="fa-solid fa-award text-xl"></i>
+                        </div>
+
+                        <div>
+                            <h4 class="font-bold text-slate-900 dark:text-white">
+                                Premium Quality
+                            </h4>
+
+                            <p class="text-sm text-slate-500 dark:text-slate-400">
+                                Crafted with elegance and precision.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ==================== ABOUT HERO SECTION END ==================== -->
+
+
+<!-- ==================== OUR STORY SECTION START ==================== -->
+<section class="bg-white py-24 dark:bg-slate-950">
+
+    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+
+        <div class="grid items-center gap-16 lg:grid-cols-2">
+
+            <!-- Images -->
+            <div class="relative">
+
+                <img src="../assets/images/about/story-main.jpg"
+                    alt="Luxe Threads Story"
+                    class="w-full rounded-3xl shadow-xl object-cover">
+
+                <img src="../assets/images/about/story-small.jpg"
+                    alt="Fashion Collection"
+                    class="absolute -bottom-10 -right-8 hidden w-60 rounded-2xl border-8 border-white shadow-2xl lg:block dark:border-slate-950">
+
+            </div>
+
+            <!-- Content -->
+            <div>
+
+                <span
+                    class="inline-flex items-center gap-2 rounded-full bg-rose-100 px-5 py-2 text-sm font-semibold text-rose-600 dark:bg-rose-900/30 dark:text-rose-400">
+
+                    <i class="fa-solid fa-book-open"></i>
+                    Our Story
+
+                </span>
+
+                <h2
+                    class="mt-6 text-4xl font-extrabold leading-tight text-slate-900 dark:text-white">
+
+                    Fashion That Inspires
+                    <span
+                        class="bg-gradient-to-r from-rose-500 to-pink-600 bg-clip-text text-transparent">
+                        Confidence
+                    </span>
+
+                </h2>
+
+                <p class="mt-6 text-lg leading-8 text-slate-600 dark:text-slate-300">
+
+                    Luxe Threads was founded with one simple vision—to make
+                    premium fashion accessible to everyone. Our collections are
+                    thoughtfully curated to combine timeless elegance,
+                    contemporary trends, and exceptional craftsmanship.
+
+                </p>
+
+                <p class="mt-5 text-lg leading-8 text-slate-600 dark:text-slate-300">
+
+                    Every design reflects our commitment to quality, comfort,
+                    and individuality. Whether you're dressing for work,
+                    celebrations, or everyday life, Luxe Threads helps you look
+                    and feel your best.
+
+                </p>
+
+                <!-- Features -->
+
+                <div class="mt-10 space-y-5">
+
+                    <div class="flex items-start gap-4">
+
+                        <div
+                            class="flex h-12 w-12 items-center justify-center rounded-full bg-rose-100 text-rose-600 dark:bg-rose-900/30 dark:text-rose-400">
+
+                            <i class="fa-solid fa-shirt"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h4 class="font-bold text-slate-900 dark:text-white">
+                                Premium Fabrics
+                            </h4>
+
+                            <p class="mt-1 text-slate-600 dark:text-slate-400">
+                                Carefully selected materials that provide luxury,
+                                durability, and all-day comfort.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="flex items-start gap-4">
+
+                        <div
+                            class="flex h-12 w-12 items-center justify-center rounded-full bg-rose-100 text-rose-600 dark:bg-rose-900/30 dark:text-rose-400">
+
+                            <i class="fa-solid fa-palette"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h4 class="font-bold text-slate-900 dark:text-white">
+                                Modern Designs
+                            </h4>
+
+                            <p class="mt-1 text-slate-600 dark:text-slate-400">
+                                Elegant collections inspired by global fashion
+                                trends while maintaining timeless appeal.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="flex items-start gap-4">
+
+                        <div
+                            class="flex h-12 w-12 items-center justify-center rounded-full bg-rose-100 text-rose-600 dark:bg-rose-900/30 dark:text-rose-400">
+
+                            <i class="fa-solid fa-heart"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h4 class="font-bold text-slate-900 dark:text-white">
+                                Customer First
+                            </h4>
+
+                            <p class="mt-1 text-slate-600 dark:text-slate-400">
+                                Every collection is designed to deliver style,
+                                confidence, and a memorable shopping experience.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ==================== OUR STORY SECTION END ==================== -->
+
+
+<!-- ==================== MISSION & VISION START ==================== -->
+<section class="bg-white py-20 dark:bg-slate-950">
+
+    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+
+        <!-- Heading -->
+        <div class="mx-auto max-w-3xl text-center">
+
+            <span
+                class="inline-flex items-center gap-2 rounded-full bg-rose-100 px-5 py-2 text-sm font-semibold text-rose-600 dark:bg-rose-900/30 dark:text-rose-400">
+
+                <i class="fa-solid fa-bullseye"></i>
+                Our Purpose
+
+            </span>
+
+            <h2 class="mt-5 text-4xl font-extrabold text-slate-900 dark:text-white">
+
+                Driven by Passion,
+                <span class="bg-gradient-to-r from-rose-500 to-pink-600 bg-clip-text text-transparent">
+                    Inspired by Style
+                </span>
+
+            </h2>
+
+            <p class="mt-5 text-lg leading-7 text-slate-600 dark:text-slate-300">
+                Everything we do is guided by a passion for fashion, innovation,
+                and creating meaningful experiences for our customers.
+            </p>
+
+        </div>
+
+        <!-- Cards -->
+        <div class="mt-14 grid gap-6 lg:grid-cols-2">
+
+            <!-- Mission -->
+            <div
+                class="group rounded-3xl border border-slate-200 bg-gradient-to-br from-white to-rose-50 p-7 shadow-lg transition duration-500 hover:-translate-y-2 hover:shadow-xl dark:border-slate-800 dark:from-slate-900 dark:to-slate-950">
+
+                <div
+                    class="flex h-16 w-16 items-center justify-center rounded-2xl bg-rose-100 text-rose-600 transition group-hover:bg-rose-600 group-hover:text-white dark:bg-rose-900/30 dark:text-rose-400">
+
+                    <i class="fa-solid fa-rocket text-2xl"></i>
+
+                </div>
+
+                <h3 class="mt-6 text-2xl font-bold text-slate-900 dark:text-white">
+                    Our Mission
+                </h3>
+
+                <p class="mt-4 text-base leading-7 text-slate-600 dark:text-slate-300">
+                    To provide premium fashion that combines quality,
+                    affordability, and timeless elegance while empowering every
+                    individual to express their unique personality with confidence.
+                </p>
+
+                <div class="mt-6 space-y-3 border-t border-slate-200 pt-5 dark:border-slate-700">
+
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-circle-check text-rose-600"></i>
+                        <span class="text-slate-700 dark:text-slate-300">
+                            Premium Craftsmanship
+                        </span>
+                    </div>
+
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-circle-check text-rose-600"></i>
+                        <span class="text-slate-700 dark:text-slate-300">
+                            Sustainable Fashion
+                        </span>
+                    </div>
+
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-circle-check text-rose-600"></i>
+                        <span class="text-slate-700 dark:text-slate-300">
+                            Customer Satisfaction
+                        </span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Vision -->
+            <div
+                class="group rounded-3xl border border-slate-200 bg-gradient-to-br from-white to-slate-100 p-7 shadow-lg transition duration-500 hover:-translate-y-2 hover:shadow-xl dark:border-slate-800 dark:from-slate-900 dark:to-slate-950">
+
+                <div
+                    class="flex h-16 w-16 items-center justify-center rounded-2xl bg-slate-200 text-slate-800 transition group-hover:bg-slate-900 group-hover:text-white dark:bg-slate-800 dark:text-white">
+
+                    <i class="fa-solid fa-eye text-2xl"></i>
+
+                </div>
+
+                <h3 class="mt-6 text-2xl font-bold text-slate-900 dark:text-white">
+                    Our Vision
+                </h3>
+
+                <p class="mt-4 text-base leading-7 text-slate-600 dark:text-slate-300">
+                    To become a globally admired fashion destination by setting
+                    new standards in innovation, quality, sustainability, and
+                    exceptional customer experiences.
+                </p>
+
+                <div class="mt-6 space-y-3 border-t border-slate-200 pt-5 dark:border-slate-700">
+
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-circle-check text-slate-700 dark:text-white"></i>
+                        <span class="text-slate-700 dark:text-slate-300">
+                            Global Fashion Excellence
+                        </span>
+                    </div>
+
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-circle-check text-slate-700 dark:text-white"></i>
+                        <span class="text-slate-700 dark:text-slate-300">
+                            Innovation & Creativity
+                        </span>
+                    </div>
+
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-circle-check text-slate-700 dark:text-white"></i>
+                        <span class="text-slate-700 dark:text-slate-300">
+                            Lasting Customer Relationships
+                        </span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ==================== MISSION & VISION END ==================== -->
+
+<!-- ==================== COMPANY STATISTICS START ==================== -->
+<section class="relative overflow-hidden bg-gradient-to-r from-rose-600 via-pink-600 to-rose-700 py-24">
+
+    <!-- Background Decoration -->
+    <div class="absolute -top-24 -left-24 h-72 w-72 rounded-full bg-white/10 blur-3xl"></div>
+    <div class="absolute -bottom-24 -right-24 h-80 w-80 rounded-full bg-white/10 blur-3xl"></div>
+
+    <div class="relative mx-auto max-w-7xl px-6 lg:px-8">
+
+        <!-- Heading -->
+        <div class="mx-auto max-w-3xl text-center">
+
+            <span class="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-5 py-2 text-sm font-semibold text-white">
+
+                <i class="fa-solid fa-chart-line"></i>
+                Our Achievements
+
+            </span>
+
+            <h2 class="mt-6 text-4xl font-extrabold text-white">
+
+                Numbers That Reflect
+                Our Success
+
+            </h2>
+
+            <p class="mt-6 text-lg leading-8 text-rose-100">
+
+                Every milestone represents the trust our customers place in us.
+                We continue to grow while delivering premium fashion and
+                exceptional service.
+
+            </p>
+
+        </div>
+
+        <!-- Statistics -->
+        <div class="mt-16 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+
+            <!-- Customers -->
+            <div class="rounded-3xl border border-white/20 bg-white/10 p-8 text-center backdrop-blur-lg transition duration-500 hover:-translate-y-2 hover:bg-white/20">
+
+                <div class="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-white text-rose-600">
+
+                    <i class="fa-solid fa-users text-3xl"></i>
+
+                </div>
+
+                <h3 class="mt-6 text-5xl font-extrabold text-white">
+                    20K+
+                </h3>
+
+                <p class="mt-3 text-lg text-rose-100">
+                    Happy Customers
+                </p>
+
+            </div>
+
+            <!-- Products -->
+            <div class="rounded-3xl border border-white/20 bg-white/10 p-8 text-center backdrop-blur-lg transition duration-500 hover:-translate-y-2 hover:bg-white/20">
+
+                <div class="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-white text-rose-600">
+
+                    <i class="fa-solid fa-shirt text-3xl"></i>
+
+                </div>
+
+                <h3 class="mt-6 text-5xl font-extrabold text-white">
+                    500+
+                </h3>
+
+                <p class="mt-3 text-lg text-rose-100">
+                    Premium Products
+                </p>
+
+            </div>
+
+            <!-- Brands -->
+            <div class="rounded-3xl border border-white/20 bg-white/10 p-8 text-center backdrop-blur-lg transition duration-500 hover:-translate-y-2 hover:bg-white/20">
+
+                <div class="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-white text-rose-600">
+
+                    <i class="fa-solid fa-store text-3xl"></i>
+
+                </div>
+
+                <h3 class="mt-6 text-5xl font-extrabold text-white">
+                    50+
+                </h3>
+
+                <p class="mt-3 text-lg text-rose-100">
+                    Fashion Brands
+                </p>
+
+            </div>
+
+            <!-- Satisfaction -->
+            <div class="rounded-3xl border border-white/20 bg-white/10 p-8 text-center backdrop-blur-lg transition duration-500 hover:-translate-y-2 hover:bg-white/20">
+
+                <div class="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-white text-rose-600">
+
+                    <i class="fa-solid fa-heart text-3xl"></i>
+
+                </div>
+
+                <h3 class="mt-6 text-5xl font-extrabold text-white">
+                    98%
+                </h3>
+
+                <p class="mt-3 text-lg text-rose-100">
+                    Customer Satisfaction
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ==================== COMPANY STATISTICS END ==================== -->
+
+<!-- ==================== MEET OUR TEAM START ==================== -->
+<section class="bg-white py-24 dark:bg-slate-950">
+
+    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+
+        <!-- Heading -->
+        <div class="mx-auto max-w-3xl text-center">
+
+            <span
+                class="inline-flex items-center gap-2 rounded-full bg-rose-100 px-5 py-2 text-sm font-semibold text-rose-600 dark:bg-rose-900/30 dark:text-rose-400">
+
+                <i class="fa-solid fa-user-group"></i>
+                Meet Our Team
+
+            </span>
+
+            <h2 class="mt-6 text-4xl font-extrabold text-slate-900 dark:text-white">
+
+                The People Behind
+                <span class="bg-gradient-to-r from-rose-500 to-pink-600 bg-clip-text text-transparent">
+                    Luxe Threads
+                </span>
+
+            </h2>
+
+            <p class="mt-6 text-lg leading-8 text-slate-600 dark:text-slate-300">
+                Our passionate team blends creativity, craftsmanship, and innovation
+                to deliver fashion that inspires confidence and elegance.
+            </p>
+
+        </div>
+
+        <!-- Team Grid -->
+        <div class="mt-16 grid gap-8 sm:grid-cols-2 xl:grid-cols-4">
+
+            <!-- Member 1 -->
+            <div
+                class="group rounded-3xl border border-slate-200 bg-white p-8 text-center shadow-lg transition duration-500 hover:-translate-y-3 hover:shadow-2xl dark:border-slate-800 dark:bg-slate-900">
+
+                <img src="../assets/images/team/team-1.jpg"
+                    alt="Emma Carter"
+                    class="mx-auto h-36 w-36 rounded-full object-cover ring-4 ring-rose-100 transition duration-500 group-hover:ring-rose-500 dark:ring-slate-700">
+
+                <h3 class="mt-6 text-2xl font-bold text-slate-900 dark:text-white">
+                    Emma Carter
+                </h3>
+
+                <p class="mt-2 font-medium text-rose-600 dark:text-rose-400">
+                    Founder & Creative Director
+                </p>
+
+                <p class="mt-5 text-sm leading-7 text-slate-600 dark:text-slate-400">
+                    Leads the brand with a vision for timeless fashion,
+                    premium quality, and customer satisfaction.
+                </p>
+
+                <div class="mt-6 flex justify-center gap-4">
+
+                    <a href="#" class="flex h-10 w-10 items-center justify-center rounded-full bg-slate-100 text-slate-700 transition hover:bg-rose-600 hover:text-white dark:bg-slate-800 dark:text-white">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" class="flex h-10 w-10 items-center justify-center rounded-full bg-slate-100 text-slate-700 transition hover:bg-rose-600 hover:text-white dark:bg-slate-800 dark:text-white">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="#" class="flex h-10 w-10 items-center justify-center rounded-full bg-slate-100 text-slate-700 transition hover:bg-rose-600 hover:text-white dark:bg-slate-800 dark:text-white">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Member 2 -->
+            <div
+                class="group rounded-3xl border border-slate-200 bg-white p-8 text-center shadow-lg transition duration-500 hover:-translate-y-3 hover:shadow-2xl dark:border-slate-800 dark:bg-slate-900">
+
+                <img src="../assets/images/team/team-2.jpg"
+                    alt="Daniel Brooks"
+                    class="mx-auto h-36 w-36 rounded-full object-cover ring-4 ring-rose-100 transition duration-500 group-hover:ring-rose-500 dark:ring-slate-700">
+
+                <h3 class="mt-6 text-2xl font-bold text-slate-900 dark:text-white">
+                    Daniel Brooks
+                </h3>
+
+                <p class="mt-2 font-medium text-rose-600 dark:text-rose-400">
+                    Head of Design
+                </p>
+
+                <p class="mt-5 text-sm leading-7 text-slate-600 dark:text-slate-400">
+                    Creates elegant collections inspired by global trends and
+                    modern lifestyles.
+                </p>
+
+                <div class="mt-6 flex justify-center gap-4">
+
+                    <a href="#" class="flex h-10 w-10 items-center justify-center rounded-full bg-slate-100 text-slate-700 transition hover:bg-rose-600 hover:text-white dark:bg-slate-800 dark:text-white">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" class="flex h-10 w-10 items-center justify-center rounded-full bg-slate-100 text-slate-700 transition hover:bg-rose-600 hover:text-white dark:bg-slate-800 dark:text-white">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="#" class="flex h-10 w-10 items-center justify-center rounded-full bg-slate-100 text-slate-700 transition hover:bg-rose-600 hover:text-white dark:bg-slate-800 dark:text-white">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Member 3 -->
+            <div
+                class="group rounded-3xl border border-slate-200 bg-white p-8 text-center shadow-lg transition duration-500 hover:-translate-y-3 hover:shadow-2xl dark:border-slate-800 dark:bg-slate-900">
+
+                <img src="../assets/images/team/team-3.jpg"
+                    alt="Sophia Williams"
+                    class="mx-auto h-36 w-36 rounded-full object-cover ring-4 ring-rose-100 transition duration-500 group-hover:ring-rose-500 dark:ring-slate-700">
+
+                <h3 class="mt-6 text-2xl font-bold text-slate-900 dark:text-white">
+                    Sophia Williams
+                </h3>
+
+                <p class="mt-2 font-medium text-rose-600 dark:text-rose-400">
+                    Marketing Manager
+                </p>
+
+                <p class="mt-5 text-sm leading-7 text-slate-600 dark:text-slate-400">
+                    Connects our brand with customers through innovative campaigns
+                    and engaging experiences.
+                </p>
+
+                <div class="mt-6 flex justify-center gap-4">
+
+                    <a href="#" class="flex h-10 w-10 items-center justify-center rounded-full bg-slate-100 text-slate-700 transition hover:bg-rose-600 hover:text-white dark:bg-slate-800 dark:text-white">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" class="flex h-10 w-10 items-center justify-center rounded-full bg-slate-100 text-slate-700 transition hover:bg-rose-600 hover:text-white dark:bg-slate-800 dark:text-white">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="#" class="flex h-10 w-10 items-center justify-center rounded-full bg-slate-100 text-slate-700 transition hover:bg-rose-600 hover:text-white dark:bg-slate-800 dark:text-white">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Member 4 -->
+            <div
+                class="group rounded-3xl border border-slate-200 bg-white p-8 text-center shadow-lg transition duration-500 hover:-translate-y-3 hover:shadow-2xl dark:border-slate-800 dark:bg-slate-900">
+
+                <img src="../assets/images/team/team-4.jpg"
+                    alt="James Wilson"
+                    class="mx-auto h-36 w-36 rounded-full object-cover ring-4 ring-rose-100 transition duration-500 group-hover:ring-rose-500 dark:ring-slate-700">
+
+                <h3 class="mt-6 text-2xl font-bold text-slate-900 dark:text-white">
+                    James Wilson
+                </h3>
+
+                <p class="mt-2 font-medium text-rose-600 dark:text-rose-400">
+                    Customer Experience Lead
+                </p>
+
+                <p class="mt-5 text-sm leading-7 text-slate-600 dark:text-slate-400">
+                    Ensures every customer enjoys exceptional service from browsing
+                    to delivery.
+                </p>
+
+                <div class="mt-6 flex justify-center gap-4">
+
+                    <a href="#" class="flex h-10 w-10 items-center justify-center rounded-full bg-slate-100 text-slate-700 transition hover:bg-rose-600 hover:text-white dark:bg-slate-800 dark:text-white">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" class="flex h-10 w-10 items-center justify-center rounded-full bg-slate-100 text-slate-700 transition hover:bg-rose-600 hover:text-white dark:bg-slate-800 dark:text-white">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="#" class="flex h-10 w-10 items-center justify-center rounded-full bg-slate-100 text-slate-700 transition hover:bg-rose-600 hover:text-white dark:bg-slate-800 dark:text-white">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ==================== MEET OUR TEAM END ==================== -->
+
+
+
+
+
+
+<!--==================== FOOTER START ====================-->
+<footer class="bg-slate-900 text-slate-300">
+
+    <!-- Top Footer -->
+    <div class="mx-auto max-w-7xl px-6 py-20 lg:px-8">
+
+        <div class="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
+
+            <!-- Logo -->
+            <div>
+
+                <a href="index.html" class="flex items-center gap-3">
+
+                    <div
+                        class="flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-r from-blue-600 to-indigo-600 text-white">
+
+                        <i class="fa-solid fa-shirt text-xl"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h2 class="text-2xl font-black text-white">
+                            Luxe Threads
+                        </h2>
+
+                        <p class="text-sm text-slate-400">
+                            Men's Fashion Boutique
+                        </p>
+
+                    </div>
+
+                </a>
+
+                <p class="mt-6 leading-8">
+
+                    Discover premium men's fashion designed for confidence,
+                    comfort, and timeless style. From casual essentials to
+                    tailored suits, we help you dress your best every day.
+
+                </p>
+
+                <!-- Social -->
+                <div class="mt-8 flex gap-4">
+
+                    <a href="#"
+                        class="flex h-11 w-11 items-center justify-center rounded-full bg-slate-800 transition hover:bg-blue-600">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#"
+                        class="flex h-11 w-11 items-center justify-center rounded-full bg-slate-800 transition hover:bg-pink-500">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#"
+                        class="flex h-11 w-11 items-center justify-center rounded-full bg-slate-800 transition hover:bg-sky-500">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+
+                    <a href="#"
+                        class="flex h-11 w-11 items-center justify-center rounded-full bg-slate-800 transition hover:bg-red-600">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+
+                <h3 class="text-xl font-bold text-white">
+                    Quick Links
+                </h3>
+
+                <ul class="mt-8 space-y-4">
+
+                    <li><a href="index.html" class="transition hover:text-blue-400">Home</a></li>
+
+                    <li><a href="pages/about.html" class="transition hover:text-blue-400">About Us</a></li>
+
+                    <li><a href="pages/services.html" class="transition hover:text-blue-400">Services</a></li>
+
+                    <li><a href="pages/blog.html" class="transition hover:text-blue-400">Blog</a></li>
+
+                    <li><a href="pages/contact.html" class="transition hover:text-blue-400">Contact</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Customer Service -->
+            <div>
+
+                <h3 class="text-xl font-bold text-white">
+                    Customer Service
+                </h3>
+
+                <ul class="mt-8 space-y-4">
+
+                    <li><a href="#" class="transition hover:text-blue-400">Size Guide</a></li>
+
+                    <li><a href="#" class="transition hover:text-blue-400">Shipping Information</a></li>
+
+                    <li><a href="#" class="transition hover:text-blue-400">Returns & Exchanges</a></li>
+
+                    <li><a href="#" class="transition hover:text-blue-400">FAQs</a></li>
+
+                    <li><a href="#" class="transition hover:text-blue-400">Privacy Policy</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Contact -->
+            <div>
+
+                <h3 class="text-xl font-bold text-white">
+                    Contact Us
+                </h3>
+
+                <ul class="mt-8 space-y-5">
+
+                    <li class="flex items-start gap-3">
+
+                        <i class="fa-solid fa-location-dot mt-1 text-blue-400"></i>
+
+                        <span>
+                            25 Fashion Street,<br>
+                            Chennai, Tamil Nadu 600001
+                        </span>
+
+                    </li>
+
+                    <li class="flex items-center gap-3">
+
+                        <i class="fa-solid fa-phone text-blue-400"></i>
+
+                        <span>+91 98765 43210</span>
+
+                    </li>
+
+                    <li class="flex items-center gap-3">
+
+                        <i class="fa-solid fa-envelope text-blue-400"></i>
+
+                        <span>support@luxethreads.com</span>
+
+                    </li>
+
+                </ul>
+
+                <!-- Newsletter -->
+                <div class="mt-8">
+
+                    <h4 class="mb-3 font-semibold text-white">
+                        Subscribe
+                    </h4>
+
+                    <form class="flex overflow-hidden rounded-full bg-slate-800">
+
+                        <input
+                            type="email"
+                            placeholder="Your Email"
+                            class="w-full bg-transparent px-5 py-3 text-white placeholder:text-slate-400 focus:outline-none">
+
+                        <button
+                            class="bg-blue-600 px-6 text-white transition hover:bg-blue-700">
+
+                            <i class="fa-solid fa-paper-plane"></i>
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Bottom Footer -->
+    <div class="border-t border-slate-800">
+
+        <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 py-6 text-center text-sm text-slate-400 md:flex-row">
+
+            <p>
+                © 2026 Luxe Threads. All Rights Reserved.
+            </p>
+
+            <div class="flex gap-6">
+
+                <a href="#" class="transition hover:text-white">
+                    Terms & Conditions
+                </a>
+
+                <a href="#" class="transition hover:text-white">
+                    Privacy Policy
+                </a>
+
+                <a href="#" class="transition hover:text-white">
+                    Cookie Policy
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+<!--==================== FOOTER END ====================-->
+
+
+</body>
+</html>
