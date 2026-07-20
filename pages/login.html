@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Luxe Threads</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { darkMode: 'class' };
+        if (localStorage.getItem('theme') === 'dark') {
+            document.documentElement.classList.add('dark');
+        }
+    </script>
+</head>
+
+<body class="min-h-screen bg-gray-100 dark:bg-slate-950 dark:text-white">
+
+    <section class="flex min-h-screen">
+
+        <!-- Left Side -->
+        <div class="hidden lg:flex w-1/2 relative">
+            <img src="../assets/images/c100.jpg"
+                alt="Fashion"
+                class="h-full w-full object-cover">
+
+            <div class="absolute inset-0 bg-black/50"></div>
+
+            <div class="absolute inset-0 flex flex-col justify-center px-16 text-white">
+                <h1 class="text-5xl font-bold mb-6">
+                    Welcome to Luxe Threads
+                </h1>
+
+                <p class="text-lg text-gray-200 leading-relaxed">
+                    Discover the latest fashion trends, premium collections,
+                    and exclusive offers crafted just for you.
+                </p>
+            </div>
+        </div>
+
+        <!-- Right Side -->
+        <div class="flex w-full lg:w-1/2 items-center justify-center bg-white px-6 py-12 dark:bg-slate-900">
+
+            <div class="w-full max-w-md">
+
+                <div class="text-center mb-10">
+                    <h2 class="text-4xl font-bold text-gray-900 dark:text-white">
+                        Sign In
+                    </h2>
+
+                    <p class="mt-3 text-gray-500 dark:text-slate-300">
+                        Access your Luxe Threads account
+                    </p>
+                </div>
+
+                <form class="space-y-6">
+
+                    <div>
+                        <label class="mb-2 block text-sm font-medium text-gray-700 dark:text-white">
+                            Email Address
+                        </label>
+
+                        <input type="email"
+                            placeholder="Enter your email"
+                            class="w-full rounded-xl border border-gray-300 px-4 py-3 text-gray-900 outline-none transition focus:border-pink-500 focus:ring-2 focus:ring-pink-200 dark:border-slate-700 dark:bg-slate-800 dark:text-white">
+                    </div>
+
+                    <div>
+                        <label class="mb-2 block text-sm font-medium text-gray-700 dark:text-white">
+                            Password
+                        </label>
+
+                        <input type="password"
+                            placeholder="Enter your password"
+                            class="w-full rounded-xl border border-gray-300 px-4 py-3 text-gray-900 outline-none transition focus:border-pink-500 focus:ring-2 focus:ring-pink-200 dark:border-slate-700 dark:bg-slate-800 dark:text-white">
+                    </div>
+
+                    <div class="flex items-center justify-between">
+                        <label class="flex items-center gap-2 text-sm text-gray-600 dark:text-slate-300">
+                            <input type="checkbox" class="rounded">
+                            Remember me
+                        </label>
+
+                        <a href="#" class="text-sm font-medium text-pink-600 hover:text-pink-700">
+                            Forgot Password?
+                        </a>
+                    </div>
+
+                    <button
+                        type="submit"
+                        class="w-full rounded-xl bg-pink-600 py-3 font-semibold text-white transition hover:bg-pink-700">
+                        Login
+                    </button>
+
+                    <div class="relative">
+                        <div class="absolute inset-0 flex items-center">
+                            <div class="w-full border-t"></div>
+                        </div>
+
+                        <div class="relative flex justify-center text-sm">
+                            <span class="bg-white px-4 text-gray-500 dark:bg-slate-900 dark:text-slate-300">
+                                OR
+                            </span>
+                        </div>
+                    </div>
+
+                    <button
+                        type="button"
+                        class="w-full rounded-xl border border-gray-300 py-3 font-medium text-gray-700 transition hover:bg-gray-50 dark:border-slate-700 dark:text-white dark:hover:bg-slate-800">
+                        Continue with Google
+                    </button>
+
+                </form>
+
+                <p class="mt-8 text-center text-gray-600 dark:text-slate-300">
+                    Don't have an account?
+                    <a href="register.html"
+                        class="font-semibold text-pink-600 hover:text-pink-700">
+                        Create Account
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+</html>
