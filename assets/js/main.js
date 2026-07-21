@@ -73,17 +73,42 @@ document.addEventListener("DOMContentLoaded", () => {
     const routePrefix = isPageFile ? "" : "pages/";
     const homeRoute = isPageFile ? "../index.html" : "index.html";
     const routes = {
+        home: homeRoute,
         "men's boutique": homeRoute,
         "women's boutique": `${routePrefix}home-2.html`,
         about: `${routePrefix}about.html`,
+        "about us": `${routePrefix}about.html`,
         services: `${routePrefix}services.html`,
         "service details": `${routePrefix}service-details.html`,
         blog: `${routePrefix}blog.html`,
         "blog details": `${routePrefix}blog-details.html`,
         "coming soon": `${routePrefix}coming-soon.html`,
         contact: `${routePrefix}contact.html`,
-        login: `${routePrefix}login.html`
+        login: `${routePrefix}login.html`,
+        "view lookbook": `${routePrefix}lookbook.html`,
+        "explore collection": `${routePrefix}shop.html`,
+        "new arrivals": `${routePrefix}new-arrivals.html`,
+        "notify me": `${routePrefix}notify.html`,
+        "size guide": `${routePrefix}resources.html?topic=size-guide`,
+        "shipping information": `${routePrefix}resources.html?topic=shipping`,
+        "returns & exchanges": `${routePrefix}resources.html?topic=returns`,
+        faqs: `${routePrefix}resources.html?topic=faqs`,
+        "privacy policy": `${routePrefix}resources.html?topic=privacy`,
+        "cookie policy": `${routePrefix}resources.html?topic=cookies`,
+        "terms & conditions": `${routePrefix}resources.html?topic=terms`,
+        "style guide": `${routePrefix}resources.html?topic=style-guide`,
+        trends: `${routePrefix}blog.html`,
+        wardrobe: `${routePrefix}blog.html`,
+        "men's fashion": `${routePrefix}blog.html`
     };
+
+    // The logo is present on every page. Give the complete logo (including the
+    // shirt icon) one reliable home destination instead of depending on the
+    // relative URL that was written into each individual template.
+    document.querySelectorAll("#navbar a.group").forEach((logo) => {
+        logo.href = homeRoute;
+        logo.setAttribute("aria-label", "Luxe Threads home");
+    });
 
     document.querySelectorAll("#navbar a, #mobileMenu a").forEach((link) => {
         const label = (link.querySelector("h3")?.textContent || link.textContent)
@@ -93,28 +118,106 @@ document.addEventListener("DOMContentLoaded", () => {
         if (routes[label]) link.href = routes[label];
     });
 
+    // Keep the mobile drawer in sync with the desktop navigation. Grouped
+    // desktop links become accessible, tap-to-expand sections on small screens.
+    const mobileLinks = mobileMenu?.querySelector(".space-y-2");
+    if (mobileLinks) {
+        const mobileNavigation = [
+            {
+                label: "Home",
+                items: [
+                    ["Men's Boutique", routes["men's boutique"]],
+                    ["Women's Boutique", routes["women's boutique"]]
+                ]
+            },
+            ["About", routes.about],
+            {
+                label: "Services",
+                items: [
+                    ["Services", routes.services],
+                    ["Service Details", routes["service details"]]
+                ]
+            },
+            {
+                label: "Blog",
+                items: [
+                    ["Blog", routes.blog],
+                    ["Blog Details", routes["blog details"]]
+                ]
+            },
+            ["Coming Soon", routes["coming soon"]],
+            ["Contact", routes.contact]
+        ];
+
+        const linkClass = "block rounded-xl px-4 py-3 font-medium transition hover:bg-slate-100 dark:hover:bg-slate-800";
+        mobileLinks.innerHTML = mobileNavigation.map((entry) => {
+            if (Array.isArray(entry)) {
+                return `<a href="${entry[1]}" class="${linkClass}">${entry[0]}</a>`;
+            }
+
+            const id = `mobile-${entry.label.toLowerCase().replace(/\s+/g, "-")}`;
+            return `
+                <section class="rounded-xl" data-mobile-dropdown>
+                    <button type="button" class="flex w-full items-center justify-between rounded-xl px-4 py-3 font-medium transition hover:bg-slate-100 dark:hover:bg-slate-800" aria-expanded="false" aria-controls="${id}">
+                        ${entry.label}
+                        <i class="fa-solid fa-chevron-down text-xs transition-transform duration-200"></i>
+                    </button>
+                    <div id="${id}" class="hidden space-y-1 px-3 pb-2">
+                        ${entry.items.map(([label, href]) => `<a href="${href}" class="${linkClass} pl-7 text-sm">${label}</a>`).join("")}
+                    </div>
+                </section>`;
+        }).join("") + `
+            <a href="${routes.login}" class="mt-6 flex items-center justify-center gap-2 rounded-full bg-black py-3 font-semibold text-white transition hover:bg-slate-800">
+                <i class="fa-regular fa-user"></i>Login
+            </a>`;
+
+        mobileLinks.querySelectorAll("[data-mobile-dropdown] > button").forEach((button) => {
+            button.addEventListener("click", () => {
+                const panel = document.getElementById(button.getAttribute("aria-controls"));
+                const open = button.getAttribute("aria-expanded") === "true";
+                button.setAttribute("aria-expanded", String(!open));
+                panel?.classList.toggle("hidden", open);
+                button.querySelector("i")?.classList.toggle("rotate-180", !open);
+            });
+        });
+
+        mobileLinks.querySelectorAll("a").forEach((link) => {
+            link.addEventListener("click", () => setMobileMenu(false));
+        });
+    }
+
     // Connect page CTAs to the closest matching page that currently exists in
     // the site. Form controls and menu/theme buttons keep their own behavior.
     const ctaRoutes = {
-        "explore": routes.services,
-        "explore collection": routes.services,
-        "shop": routes.services,
+        "explore": routes["explore collection"],
+        "explore collection": routes["explore collection"],
+        "shop": routes["explore collection"],
         "discover services": routes.services,
         "view services": routes.services,
         "read more": routes["blog details"],
         "view all articles": routes.blog,
-        "notify me": routes["coming soon"],
+        "notify me": routes["notify me"],
         "contact us": routes.contact,
-        "get in touch": routes.contact
+        "get in touch": routes.contact,
+        "view lookbook": routes["view lookbook"],
+        "join vip list": routes["coming soon"]
     };
 
     document.querySelectorAll('a[href="#"], button:not([id])').forEach((control) => {
         if (control.closest("form")) return;
 
         const label = control.textContent.replace(/\s+/g, " ").trim().toLowerCase();
+        const cardTitle = control.closest(".group")?.querySelector("h3")?.textContent
+            .replace(/\s+/g, " ")
+            .trim();
+        const contextualDestination = cardTitle && label === "explore"
+            ? `${routePrefix}collection.html?style=${encodeURIComponent(cardTitle)}`
+            : cardTitle && label === "shop"
+                ? `${routePrefix}product.html?item=${encodeURIComponent(cardTitle)}`
+                : null;
         const destination = control.querySelector(".fa-cart-shopping")
             ? routes.login
-            : ctaRoutes[label];
+            : contextualDestination || ctaRoutes[label];
 
         if (!destination) return;
 
@@ -124,6 +227,15 @@ document.addEventListener("DOMContentLoaded", () => {
             control.type = "button";
             control.setAttribute("aria-label", label || "Open related page");
             control.addEventListener("click", () => window.location.assign(destination));
+        }
+    });
+
+    // Blog category cards are filters in the design, so they should always
+    // take visitors to the article index rather than leave a dead link.
+    document.querySelectorAll('a[href="#"]').forEach((link) => {
+        const label = link.textContent.replace(/\s+/g, " ").trim().toLowerCase();
+        if (/^(accessories|lifestyle|men'?s|news|trends|women'?s)(\s+\d+\s+articles)?$/.test(label)) {
+            link.href = routes.blog;
         }
     });
 

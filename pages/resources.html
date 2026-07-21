@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxe Threads | Customer Guide</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-900">
+    <header class="border-b border-slate-200 bg-white">
+        <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
+            <a href="../index.html" class="flex items-center gap-3 font-serif text-2xl font-bold">
+                <span class="flex h-11 w-11 items-center justify-center rounded-full bg-black text-white">&#128085;</span>
+                Luxe Threads
+            </a>
+            <a href="contact.html" class="rounded-full bg-slate-900 px-5 py-2.5 text-sm font-semibold text-white">Contact us</a>
+        </div>
+    </header>
+    <main class="mx-auto max-w-4xl px-6 py-16">
+        <p id="eyebrow" class="mb-3 text-sm font-bold uppercase tracking-[0.2em] text-rose-600">Customer care</p>
+        <h1 id="title" class="text-4xl font-bold sm:text-5xl">Customer Guide</h1>
+        <p id="intro" class="mt-5 max-w-2xl text-lg leading-8 text-slate-600"></p>
+        <section id="content" class="mt-10 grid gap-5"></section>
+        <a href="../index.html" class="mt-12 inline-flex rounded-full bg-rose-600 px-6 py-3 font-semibold text-white">Back to boutique</a>
+    </main>
+    <script>
+        const guides = {
+            'size-guide': ['Size Guide', 'Find a comfortable, confident fit before you order.', ['Measure your chest, waist, hips and inseam with a soft tape measure.', 'Compare your measurements with the size chart shown on each collection item.', 'Between sizes? Choose the roomier fit for relaxed styles, or contact us for personal guidance.']],
+            shipping: ['Shipping Information', 'Everything you need to know before your order is on its way.', ['Orders are processed on business days after payment confirmation.', 'Delivery estimates and available options are shown during checkout.', 'You will receive tracking information once your order has been dispatched.']],
+            returns: ['Returns & Exchanges', 'We want you to love every Luxe Threads piece.', ['Keep items unworn, unwashed and with original tags attached.', 'Start your return or exchange by contacting our care team with your order number.', 'Once approved, we will share the return instructions and next steps.']],
+            faqs: ['Frequently Asked Questions', 'Quick answers to our most common customer questions.', ['Need help choosing a size? Use our Size Guide or message the team.', 'You can check your delivery status from the tracking link in your dispatch email.', 'For order changes, contact us as soon as possible and include your order number.']],
+            privacy: ['Privacy Policy', 'How Luxe Threads handles the information you share with us.', ['We use your details to process orders, provide support and improve your experience.', 'We do not sell your personal information.', 'You can contact us to request help with your account or data.']],
+            cookies: ['Cookie Policy', 'How cookies help our boutique work smoothly.', ['Cookies remember preferences such as theme and language settings.', 'They help us understand which pages are useful to visitors.', 'You can manage cookies through your browser settings.']],
+            terms: ['Terms & Conditions', 'The simple terms for browsing and shopping with Luxe Threads.', ['Product availability and prices may change before an order is confirmed.', 'Please review your order details carefully before checkout.', 'For questions about an order, contact our customer care team.']],
+            'style-guide': ['Style Guide', 'Easy ways to build a polished wardrobe around your favourite pieces.', ['Start with timeless essentials in colours you can wear often.', 'Balance statement pieces with clean, simple layers.', 'Choose fit and comfort first—confidence is always in style.']]
+        };
+        const guide = guides[new URLSearchParams(location.search).get('topic')] || guides.faqs;
+        document.title = `Luxe Threads | ${guide[0]}`;
+        document.getElementById('title').textContent = guide[0];
+        document.getElementById('intro').textContent = guide[1];
+        document.getElementById('content').innerHTML = guide[2].map((item, index) => `<article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"><h2 class="text-lg font-bold">${index + 1}. ${item}</h2></article>`).join('');
+    </script>
+</body>
+</html>
