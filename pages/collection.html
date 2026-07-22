@@ -1,21 +1,126 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Luxe Threads | Collection</title><script src="https://cdn.tailwindcss.com"></script></head>
-<body class="min-h-screen bg-slate-50 text-slate-900">
-    <header class="bg-white shadow-sm"><div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-5 sm:px-8"><a href="../index.html" class="font-serif text-xl font-bold sm:text-2xl">Luxe Threads</a><a href="shop.html" class="rounded-full bg-slate-900 px-4 py-2 text-sm font-semibold text-white">All collections</a></div></header>
-    <main class="mx-auto max-w-6xl px-5 py-12 sm:px-8 sm:py-16">
-        <p class="text-sm font-bold uppercase tracking-[.2em] text-rose-600">Curated collection</p>
-        <h1 id="title" class="mt-3 text-4xl font-bold sm:text-5xl">Collection</h1>
-        <p id="intro" class="mt-5 max-w-2xl text-base leading-7 text-slate-600 sm:text-lg"></p>
-        <div id="items" class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3"></div>
-    </main>
-    <script>
-        const style = new URLSearchParams(location.search).get('style') || 'Signature Styles';
-        const names = { 'Business Suits': ['Tailored Navy Suit', 'Modern Wedding Suit', 'Essential Charcoal Blazer'], 'Casual Shirts': ['Linen Weekend Shirt', 'Oxford Everyday Shirt', 'Relaxed Camp Collar'], 'Premium Blazers': ['Italian Wool Blazer', 'Textured Evening Blazer', 'Classic Black Blazer'], 'Denim Collection': ['Classic Blue Jeans', 'Indigo Denim Jacket', 'Relaxed Straight Jean'], 'Evening Wear': ['Midnight Satin Dress', 'Velvet Occasion Dress', 'Embellished Evening Set'], 'Casual Chic': ['Soft Tailored Co-ord', 'Weekend Knit Set', 'Easy Everyday Dress'], 'Designer Picks': ['Statement Embellished Dress', 'Signature Silk Set', 'Limited Edition Gown'] };
-        const products = names[style] || ['Curated Essential', 'Signature Piece', 'Everyday Favourite'];
-        document.title = `Luxe Threads | ${style}`;
-        document.getElementById('title').textContent = style;
-        document.getElementById('intro').textContent = `Discover ${style.toLowerCase()} selected for quality, comfort and a confident finish.`;
-        document.getElementById('items').innerHTML = products.map((name, i) => `<article class="rounded-3xl bg-white p-6 shadow-sm ring-1 ring-slate-100"><div class="flex h-40 items-end rounded-2xl bg-gradient-to-br ${i === 1 ? 'from-rose-200 to-rose-400' : i === 2 ? 'from-amber-100 to-amber-300' : 'from-slate-200 to-slate-400'} p-5"><span class="text-sm font-semibold text-slate-700">Luxe Threads</span></div><h2 class="mt-5 text-xl font-bold">${name}</h2><p class="mt-2 text-slate-600">Premium fabrics and a considered silhouette for effortless style.</p><a class="mt-5 inline-flex rounded-full bg-slate-900 px-5 py-2.5 text-sm font-semibold text-white" href="product.html?item=${encodeURIComponent(name)}">View piece</a></article>`).join('');
-    </script>
-</body></html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Suits | Luxe Threads</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-slate-50">
+
+    <!-- Header -->
+    <header class="bg-white shadow">
+        <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-5">
+            <a href="../index.html" class="text-3xl font-bold">
+                Luxe Threads
+            </a>
+
+            <a href="shop.html"
+                class="bg-slate-900 text-white px-5 py-2 rounded-full hover:bg-rose-500 transition">
+                Back to Shop
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="max-w-7xl mx-auto px-6 py-14">
+
+        <h1 class="text-5xl font-bold text-slate-900">
+            Business Suits
+        </h1>
+
+        <p class="mt-4 text-lg text-slate-600">
+            Discover premium business suits crafted for elegance, confidence and comfort.
+        </p>
+
+        <!-- Products -->
+        <div class="grid gap-8 mt-12 md:grid-cols-2 lg:grid-cols-3">
+
+            <!-- Product 1 -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition">
+
+                <img src="../assets/images/c51.jpg"
+                    class="w-full h-80 object-cover"
+                    alt="Tailored Navy Suit">
+
+                <div class="p-6">
+
+                    <h2 class="text-2xl font-bold">
+                        Tailored Navy Suit
+                    </h2>
+
+                    <p class="mt-3 text-slate-600">
+                        Premium fabrics with a modern tailored fit.
+                    </p>
+
+                    <a href="product.html"
+                        class="inline-block mt-6 bg-slate-900 text-white px-6 py-3 rounded-full hover:bg-rose-500 transition">
+                        View Piece
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Product 2 -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition">
+
+                <img src="../assets/images/c52.jpg"
+                    class="w-full h-80 object-cover"
+                    alt="Modern Wedding Suit">
+
+                <div class="p-6">
+
+                    <h2 class="text-2xl font-bold">
+                        Modern Wedding Suit
+                    </h2>
+
+                    <p class="mt-3 text-slate-600">
+                        Elegant styling for weddings and special occasions.
+                    </p>
+
+                    <a href="product.html"
+                        class="inline-block mt-6 bg-slate-900 text-white px-6 py-3 rounded-full hover:bg-rose-500 transition">
+                        View Piece
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Product 3 -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition">
+
+                <img src="../assets/images/c53.jpg"
+                    class="w-full h-80 object-cover"
+                    alt="Essential Charcoal Blazer">
+
+                <div class="p-6">
+
+                    <h2 class="text-2xl font-bold">
+                        Essential Charcoal Blazer
+                    </h2>
+
+                    <p class="mt-3 text-slate-600">
+                        A timeless blazer designed for every professional wardrobe.
+                    </p>
+
+                    <a href="product.html"
+                        class="inline-block mt-6 bg-slate-900 text-white px-6 py-3 rounded-full hover:bg-rose-500 transition">
+                        View Piece
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+
+</html>

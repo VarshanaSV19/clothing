@@ -7,6 +7,11 @@ document.addEventListener("DOMContentLoaded", () => {
     // the dark: Tailwind utilities in a few page templates.
     const themeStyles = document.createElement("style");
     themeStyles.textContent = `
+        html.dark,
+        html.dark body { background-color: #000 !important; }
+        html.dark #navbar,
+        html.dark #mobileMenu,
+        html.dark body > section { background-color: #000 !important; }
         html.dark #mobileMenu { color: #f8fafc; }
         html.dark #mobileMenu h2,
         html.dark #mobileMenu a,
