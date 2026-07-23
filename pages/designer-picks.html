@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Luxe Threads</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class'
+        }
+    </script>
+
+</head>
+
+<body>
+
+
+
+<!--==================== HEADER START ====================-->
+<header id="navbar"
+    class="fixed top-0 left-0 z-[99999] w-full bg-white dark:bg-slate-900 transition-all duration-500">
+
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-8">
+
+        <!-- Logo -->
+        <a href="../index.html" class="group flex items-center gap-3">
+
+            <div
+                class="flex h-12 w-12 items-center justify-center rounded-full bg-black text-white shadow-lg transition duration-300 group-hover:rotate-6 group-hover:scale-110">
+
+                <i class="fa-solid fa-shirt text-lg"></i>
+
+            </div>
+
+            <div>
+
+                <h2 class="font-serif text-xl md:text-2xl font-bold tracking-wide text-slate-900 dark:text-white">
+    Luxe Threads
+</h2>
+
+              <p class="hidden md:block text-xs uppercase tracking-[4px] text-gray-500">
+    Fashion Boutique
+</p>
+
+            </div>
+
+        </a>
+
+        <!-- Desktop Menu -->
+
+        <nav class="hidden lg:flex">
+
+            <ul class="flex items-center gap-10">
+
+                <!-- Home -->
+
+                <li class="relative group">
+
+                    <button
+                        class="flex items-center gap-2 font-medium text-slate-700 transition duration-300 hover:text-black dark:text-gray-200">
+
+                        Home
+
+                        <i
+                            class="fa-solid fa-chevron-down text-xs transition duration-300 group-hover:rotate-180"></i>
+
+                    </button>
+
+                    <!-- Dropdown -->
+
+                   <div
+    class="invisible absolute left-0 top-full mt-2 z-[9999] w-72 translate-y-5 rounded-2xl bg-white p-5 opacity-0 shadow-2xl transition duration-300 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 dark:bg-slate-900">
+                        <a href="../index.html"
+                            class="mb-4 flex rounded-xl p-3 transition hover:bg-gray-100 dark:hover:bg-slate-800">
+
+                            <div>
+
+                                <h3 class="font-semibold">
+                                    Men's Boutique
+                                </h3>
+
+                                <p class="text-sm text-gray-500">
+                                    Premium Fashion Collection
+                                </p>
+
+                            </div>
+
+                        </a>
+
+                        <a href="home-2.html"
+                            class="flex rounded-xl p-3 transition hover:bg-gray-100 dark:hover:bg-slate-800">
+
+                            <div>
+
+                                <h3 class="font-semibold">
+                                    Women's Boutique
+                                </h3>
+
+                                <p class="text-sm text-gray-500">
+                                    Luxury Fashion Collection
+                                </p>
+
+                            </div>
+
+                        </a>
+
+                    </div>
+
+                </li>
+
+                <!-- About -->
+
+                <li>
+
+                    <a href="about.html"
+                        class="font-medium text-slate-700 transition hover:text-black dark:text-gray-200">
+
+                        About
+
+                    </a>
+
+                </li>
+
+                <!-- Services -->
+
+                <li class="relative group">
+
+                    <button
+                        class="flex items-center gap-2 font-medium text-slate-700 transition hover:text-black dark:text-gray-200">
+
+                        Services
+
+                        <i
+                            class="fa-solid fa-chevron-down text-xs transition group-hover:rotate-180"></i>
+
+                    </button>
+
+                  <div class="absolute left-0 top-full mt-1 hidden w-64 rounded-2xl bg-white p-4 shadow-2xl z-[99999] group-hover:block dark:bg-slate-900">
+
+    <a href="services.html"
+        class="block rounded-lg px-4 py-3 hover:bg-gray-100 dark:hover:bg-slate-800">
+        Services
+    </a>
+
+    <a href="service-details.html"
+        class="mt-2 block rounded-lg px-4 py-3 hover:bg-gray-100 dark:hover:bg-slate-800">
+        Service Details
+    </a>
+
+</div>
+
+                </li>
+
+                <!-- Blog -->
+
+                <li class="relative group">
+
+                    <button
+                        class="flex items-center gap-2 font-medium text-slate-700 transition hover:text-black dark:text-gray-200">
+
+                        Blog
+
+                        <i
+                            class="fa-solid fa-chevron-down text-xs transition group-hover:rotate-180"></i>
+
+                    </button>
+
+                   <div class="absolute left-0 top-full mt-1 hidden w-64 rounded-2xl bg-white p-4 shadow-2xl z-[99999] group-hover:block dark:bg-slate-900">
+
+    <a href="blog.html"
+        class="block rounded-lg px-4 py-3 hover:bg-gray-100 dark:hover:bg-slate-800">
+        Blog
+    </a>
+
+    <a href="blog-details.html"
+        class="mt-2 block rounded-lg px-4 py-3 hover:bg-gray-100 dark:hover:bg-slate-800">
+        Blog Details
+    </a>
+
+</div>
+                </li>
+
+                <!-- Coming Soon -->
+
+                <li>
+
+                    <a href="coming-soon.html"
+                        class="font-medium text-slate-700 transition hover:text-black dark:text-gray-200">
+
+                        Coming Soon
+
+                    </a>
+
+                </li>
+
+                <!-- Contact -->
+
+                <li>
+
+                    <a href="contact.html"
+                        class="font-medium text-slate-700 transition hover:text-black dark:text-gray-200">
+
+                        Contact
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </nav>
+
+                <!-- Right Side -->
+        <div class="hidden items-center gap-4 lg:flex">
+
+            <!-- RTL / LTR Toggle -->
+            <button id="rtlToggle"
+class="flex items-center gap-2 rounded-full border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 transition-all duration-300 hover:border-black hover:bg-black hover:text-white dark:border-slate-700 dark:bg-slate-900 dark:text-white">
+
+<span id="directionText">LTR</span>
+
+<div class="h-4 w-px bg-slate-300"></div>
+
+<span>RTL</span>
+
+</button>
+
+            <!-- Theme Toggle -->
+            <button id="themeToggle"
+                class="group flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-700 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-black hover:bg-black hover:text-white dark:border-slate-700 dark:bg-slate-900 dark:text-white">
+                <i class="fa-solid fa-circle-half-stroke text-lg"></i>
+            </button>
+
+            <!-- Login -->
+            <a href="login.html"
+                class="flex items-center gap-2 rounded-full bg-black px-6 py-3 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-slate-800">
+
+                <i class="fa-regular fa-user"></i>
+
+                Login
+
+            </a>
+
+        </div>
+
+        <!-- Mobile Menu Button -->
+
+      <!-- Mobile Right Side -->
+<div class="flex items-center gap-3 lg:hidden">
+
+    <!-- RTL / LTR -->
+<button id="mobileRtlToggle"
+    class="flex h-10 items-center gap-2 rounded-full border border-slate-300 bg-white px-3 text-sm font-semibold text-slate-700 shadow-sm transition hover:bg-black hover:text-white">
+
+    <i class="fa-solid fa-right-left"></i>
+    <span id="mobileDirectionText">LTR</span>
+
+</button>
+
+    <!-- Theme -->
+    <button id="mobileThemeToggle"
+        class="flex h-11 w-11 items-center justify-center rounded-full border border-slate-300 bg-white shadow-sm transition hover:bg-black hover:text-white">
+
+        <i class="fa-solid fa-circle-half-stroke"></i>
+
+    </button>
+
+    <!-- Menu -->
+    <button id="menuBtn"
+        class="flex h-11 w-11 items-center justify-center rounded-full border border-slate-300 text-slate-700 transition hover:bg-black hover:text-white">
+
+        <i class="fa-solid fa-bars text-xl"></i>
+
+    </button>
+
+</div>
+
+    </div>
+
+</header>
+
+<!-- Mobile Navigation -->
+
+<div id="mobileMenu"
+    class="fixed top-0 right-[-100%] z-[999] h-screen w-80 overflow-y-auto bg-white shadow-2xl transition-all duration-500 dark:bg-slate-950">
+
+    <!-- Header -->
+
+    <div class="flex items-center justify-between border-b border-slate-200 p-6 dark:border-slate-700">
+
+        <h2 class="text-2xl font-bold">
+
+            Luxe Threads
+
+        </h2>
+
+        <div class="flex items-center gap-3">
+
+    <!-- RTL / LTR Switch -->
+  <button id="mobileRtlToggle"
+    class="flex h-11 w-11 items-center justify-center rounded-full border border-slate-300 bg-white shadow-sm transition hover:bg-black hover:text-white">
+
+    <i class="fa-solid fa-right-left"></i>
+
+</button>
+
+    <!-- Theme Button -->
+    <button id="themeToggle"
+        class="flex h-12 w-12 items-center justify-center rounded-full border border-slate-300 bg-white shadow-sm transition-all duration-300 hover:scale-105 hover:shadow-lg dark:border-slate-700 dark:bg-slate-900">
+
+        <i id="themeIcon" class="fa-solid fa-moon text-lg"></i>
+
+    </button>
+
+    <!-- Mobile Menu -->
+    <button id="menuToggle"
+        class="flex h-12 w-12 items-center justify-center rounded-full border border-slate-300 bg-white shadow-sm transition-all duration-300 hover:scale-105 hover:shadow-lg dark:border-slate-700 dark:bg-slate-900">
+
+        <i class="fa-solid fa-bars text-lg"></i>
+
+    </button>
+
+</div>
+    </div>
+
+    <!-- Mobile Links -->
+
+    <div class="space-y-2 p-6">
+
+        <a href="../index.html"
+            class="block rounded-xl px-4 py-3 font-medium transition hover:bg-slate-100 dark:hover:bg-slate-800">
+
+            Men's Boutique
+
+        </a>
+
+        <a href="home-2.html"
+            class="block rounded-xl px-4 py-3 font-medium transition hover:bg-slate-100 dark:hover:bg-slate-800">
+
+            Women's Boutique
+
+        </a>
+
+        <a href="about.html"
+            class="block rounded-xl px-4 py-3 font-medium transition hover:bg-slate-100 dark:hover:bg-slate-800">
+
+            About
+
+        </a>
+
+        <a href="services.html"
+            class="block rounded-xl px-4 py-3 font-medium transition hover:bg-slate-100 dark:hover:bg-slate-800">
+
+            Services
+
+        </a>
+
+        <a href="blog.html"
+            class="block rounded-xl px-4 py-3 font-medium transition hover:bg-slate-100 dark:hover:bg-slate-800">
+
+            Blog
+
+        </a>
+
+        <a href="coming-soon.html"
+            class="block rounded-xl px-4 py-3 font-medium transition hover:bg-slate-100 dark:hover:bg-slate-800">
+
+            Coming Soon
+
+        </a>
+
+        <a href="contact.html"
+            class="block rounded-xl px-4 py-3 font-medium transition hover:bg-slate-100 dark:hover:bg-slate-800">
+
+            Contact
+
+        </a>
+
+        <a href="login.html"
+            class="mt-6 flex items-center justify-center gap-2 rounded-full bg-black py-3 font-semibold text-white transition hover:bg-slate-800">
+
+            <i class="fa-regular fa-user"></i>
+
+            Login
+
+        </a>
+
+    </div>
+
+</div>
+<!--==================== HEADER END ====================-->
+
+<!------------------------------------------------>
+
+<script src="../assets/js/main.js"></script>
+
+<!------------------------------------------------>
+
+
+<!--==================== DESIGNER PICKS HERO ====================-->
+<section class="relative overflow-hidden bg-gradient-to-br from-white via-amber-50 to-rose-50 pt-40 pb-24">
+
+    <!-- Decorative Circles -->
+    <div class="absolute top-10 left-10 h-72 w-72 rounded-full bg-amber-200/20 blur-3xl"></div>
+    <div class="absolute bottom-10 right-10 h-80 w-80 rounded-full bg-rose-200/20 blur-3xl"></div>
+
+    <div class="relative mx-auto max-w-7xl px-6 lg:px-8">
+
+        <div class="grid items-center gap-16 lg:grid-cols-2">
+
+            <!-- Left Content -->
+            <div>
+
+                <span
+                    class="inline-flex items-center rounded-full border border-amber-300 bg-white px-4 py-2 text-sm font-semibold text-amber-700 shadow-sm">
+
+                    ✨ Exclusive Luxury Collection
+
+                </span>
+
+                <h1 class="mt-8 text-5xl font-black leading-tight text-slate-900 md:text-6xl">
+
+                    Curated
+                    <span class="text-amber-600">
+                        Designer Picks
+                    </span>
+
+                    for Every Fashion Icon
+
+                </h1>
+
+                <p class="mt-8 max-w-xl text-lg leading-8 text-slate-600">
+
+                    Discover hand-selected designer apparel crafted with premium
+                    fabrics, elegant tailoring, and timeless sophistication.
+                    Elevate your wardrobe with exclusive styles that define luxury.
+
+                </p>
+
+                <div class="mt-10 flex flex-wrap gap-4">
+
+                    
+
+                </div>
+
+                <!-- Stats -->
+                <div class="mt-14 flex flex-wrap gap-10">
+
+                    <div>
+                        <h3 class="text-3xl font-bold text-slate-900">150+</h3>
+                        <p class="mt-1 text-slate-500">Luxury Designs</p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-3xl font-bold text-slate-900">40+</h3>
+                        <p class="mt-1 text-slate-500">Premium Brands</p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-3xl font-bold text-slate-900">100%</h3>
+                        <p class="mt-1 text-slate-500">Authentic Fashion</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Right Images -->
+            <div class="relative">
+
+                <!-- Main Image -->
+                <img src="../assets/images/c95.jpg"
+                    alt="Designer Fashion"
+                    class="rounded-[40px] shadow-2xl object-cover h-[620px] w-full">
+
+                <!-- Floating Card -->
+                <div
+                    class="absolute -bottom-6 -left-6 rounded-3xl bg-white p-6 shadow-2xl">
+
+                    <p class="text-sm uppercase tracking-wider text-amber-600 font-semibold">
+                        New Arrival
+                    </p>
+
+                    <h3 class="mt-2 text-xl font-bold text-slate-900">
+                        Luxury Signature Collection
+                    </h3>
+
+                    <p class="mt-2 text-slate-500">
+                        Crafted for elegance and modern sophistication.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!---------------------------------------------------------------------->
+
+<!--==================== DESIGNER COLLECTION ====================-->
+<section id="collection" class="bg-white py-24">
+
+    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+
+        <!-- Heading -->
+        <div class="mb-16 text-center">
+
+            <span
+                class="inline-block rounded-full bg-amber-100 px-4 py-2 text-sm font-semibold text-amber-700">
+                Exclusive Collections
+            </span>
+
+            <h2 class="mt-5 text-4xl font-black text-slate-900 md:text-5xl">
+                Crafted for Modern Luxury
+            </h2>
+
+            <p class="mx-auto mt-6 max-w-2xl text-lg text-slate-600">
+                Explore our handpicked designer collections featuring timeless
+                elegance, premium craftsmanship, and runway-inspired fashion.
+            </p>
+
+        </div>
+
+        <!-- Cards -->
+        <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
+
+            <!-- Card 1 -->
+            <div class="group overflow-hidden rounded-3xl bg-white shadow-lg transition duration-300 hover:-translate-y-2 hover:shadow-2xl">
+
+                <div class="overflow-hidden">
+                    <img src="../assets/images/c94.jpg"
+                        alt="Luxury Dresses"
+                        class="h-96 w-full object-cover transition duration-500 group-hover:scale-110">
+                </div>
+
+                <div class="p-6">
+
+                    <h3 class="text-2xl font-bold text-slate-900">
+                        Evening Couture
+                    </h3>
+
+                    <p class="mt-3 text-slate-600">
+                        Elegant gowns designed for unforgettable evenings and luxury occasions.
+                    </p>
+
+                    <div class="mt-6 flex items-center justify-between">
+
+                        <span class="font-bold text-amber-600">
+                            From ₹12,999
+                        </span>
+
+                        
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Card 2 -->
+            <div class="group overflow-hidden rounded-3xl bg-white shadow-lg transition duration-300 hover:-translate-y-2 hover:shadow-2xl">
+
+                <div class="overflow-hidden">
+                    <img src="../assets/images/c96.jpg"
+                        alt="Luxury Suits"
+                        class="h-96 w-full object-cover transition duration-500 group-hover:scale-110">
+                </div>
+
+                <div class="p-6">
+
+                    <h3 class="text-2xl font-bold text-slate-900">
+                        Signature Suits
+                    </h3>
+
+                    <p class="mt-3 text-slate-600">
+                        Tailored perfection combining modern sophistication with timeless style.
+                    </p>
+
+                    <div class="mt-6 flex items-center justify-between">
+
+                        <span class="font-bold text-amber-600">
+                            From ₹15,499
+                        </span>
+
+                        
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Card 3 -->
+            <div class="group overflow-hidden rounded-3xl bg-white shadow-lg transition duration-300 hover:-translate-y-2 hover:shadow-2xl">
+
+                <div class="overflow-hidden">
+                    <img src="../assets/images/c97.jpg"
+                        alt="Luxury Accessories"
+                        class="h-96 w-full object-cover transition duration-500 group-hover:scale-110">
+                </div>
+
+                <div class="p-6">
+
+                    <h3 class="text-2xl font-bold text-slate-900">
+                        Premium Accessories
+                    </h3>
+
+                    <p class="mt-3 text-slate-600">
+                        Complete your look with handcrafted luxury accessories.
+                    </p>
+
+                    <div class="mt-6 flex items-center justify-between">
+
+                        <span class="font-bold text-amber-600">
+                            From ₹6,999
+                        </span>
+
+                      
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Card 4 -->
+            <div class="group overflow-hidden rounded-3xl bg-white shadow-lg transition duration-300 hover:-translate-y-2 hover:shadow-2xl">
+
+                <div class="overflow-hidden">
+                    <img src="../assets/images/c98.jpg"
+                        alt="Luxury Collection"
+                        class="h-96 w-full object-cover transition duration-500 group-hover:scale-110">
+                </div>
+
+                <div class="p-6">
+
+                    <h3 class="text-2xl font-bold text-slate-900">
+                        Limited Edition
+                    </h3>
+
+                    <p class="mt-3 text-slate-600">
+                        Exclusive runway-inspired pieces available in limited quantities.
+                    </p>
+
+                    <div class="mt-6 flex items-center justify-between">
+
+                        <span class="font-bold text-amber-600">
+                            From ₹19,999
+                        </span>
+
+                        
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!------------------------------------------------------------------------------------>
+
+<!--==================== FEATURED DESIGNERS ====================-->
+<section id="featured" class="bg-slate-50 py-24">
+
+    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+
+        <!-- Heading -->
+        <div class="mx-auto mb-16 max-w-3xl text-center">
+
+            <span class="rounded-full bg-amber-100 px-4 py-2 text-sm font-semibold text-amber-700">
+                Meet Our Designers
+            </span>
+
+            <h2 class="mt-6 text-4xl font-black text-slate-900 md:text-5xl">
+                Masters of Modern Fashion
+            </h2>
+
+            <p class="mt-6 text-lg leading-8 text-slate-600">
+                Every collection is thoughtfully designed by creative minds who blend
+                timeless elegance with contemporary trends, delivering fashion that
+                stands out in every season.
+            </p>
+
+        </div>
+
+        <!-- Designers -->
+        <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+
+            <!-- Designer 1 -->
+            <div class="group overflow-hidden rounded-3xl bg-white shadow-lg transition duration-300 hover:-translate-y-2 hover:shadow-2xl">
+
+                <div class="overflow-hidden">
+                    <img src="../assets/images/c99.jpg"
+                        alt="Sophia Bennett"
+                        class="h-96 w-full object-cover transition duration-500 group-hover:scale-110">
+                </div>
+
+                <div class="p-8 text-center">
+
+                    <h3 class="text-2xl font-bold text-slate-900">
+                        Sophia Bennett
+                    </h3>
+
+                    <p class="mt-2 font-medium text-amber-600">
+                        Creative Director
+                    </p>
+
+                    <p class="mt-5 text-slate-600">
+                        Specializes in luxury evening wear with elegant silhouettes
+                        and handcrafted detailing.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Designer 2 -->
+            <div class="group overflow-hidden rounded-3xl bg-white shadow-lg transition duration-300 hover:-translate-y-2 hover:shadow-2xl">
+
+                <div class="overflow-hidden">
+                    <img src="../assets/images/c101.jpg"
+                        alt="Liam Carter"
+                        class="h-96 w-full object-cover transition duration-500 group-hover:scale-110">
+                </div>
+
+                <div class="p-8 text-center">
+
+                    <h3 class="text-2xl font-bold text-slate-900">
+                        Liam Carter
+                    </h3>
+
+                    <p class="mt-2 font-medium text-amber-600">
+                        Menswear Designer
+                    </p>
+
+                    <p class="mt-5 text-slate-600">
+                        Creates premium tailored suits with a perfect balance of
+                        comfort, craftsmanship, and modern elegance.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Designer 3 -->
+            <div class="group overflow-hidden rounded-3xl bg-white shadow-lg transition duration-300 hover:-translate-y-2 hover:shadow-2xl">
+
+                <div class="overflow-hidden">
+                    <img src="../assets/images/c102.jpg"
+                        alt="Emma Collins"
+                        class="h-96 w-full object-cover transition duration-500 group-hover:scale-110">
+                </div>
+
+                <div class="p-8 text-center">
+
+                    <h3 class="text-2xl font-bold text-slate-900">
+                        Emma Collins
+                    </h3>
+
+                    <p class="mt-2 font-medium text-amber-600">
+                        Accessories Specialist
+                    </p>
+
+                    <p class="mt-5 text-slate-600">
+                        Designs luxury handbags and accessories inspired by
+                        contemporary runway fashion.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>

@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Luxe Threads</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class'
+        }
+    </script>
+
+</head>
+
+<body>
+
+
+
+<!--==================== HEADER START ====================-->
+<header id="navbar"
+    class="fixed top-0 left-0 z-[99999] w-full bg-white dark:bg-slate-900 transition-all duration-500">
+
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-8">
+
+        <!-- Logo -->
+        <a href="../index.html" class="group flex items-center gap-3">
+
+            <div
+                class="flex h-12 w-12 items-center justify-center rounded-full bg-black text-white shadow-lg transition duration-300 group-hover:rotate-6 group-hover:scale-110">
+
+                <i class="fa-solid fa-shirt text-lg"></i>
+
+            </div>
+
+            <div>
+
+                <h2 class="font-serif text-xl md:text-2xl font-bold tracking-wide text-slate-900 dark:text-white">
+    Luxe Threads
+</h2>
+
+              <p class="hidden md:block text-xs uppercase tracking-[4px] text-gray-500">
+    Fashion Boutique
+</p>
+
+            </div>
+
+        </a>
+
+        <!-- Desktop Menu -->
+
+        <nav class="hidden lg:flex">
+
+            <ul class="flex items-center gap-10">
+
+                <!-- Home -->
+
+                <li class="relative group">
+
+                    <button
+                        class="flex items-center gap-2 font-medium text-slate-700 transition duration-300 hover:text-black dark:text-gray-200">
+
+                        Home
+
+                        <i
+                            class="fa-solid fa-chevron-down text-xs transition duration-300 group-hover:rotate-180"></i>
+
+                    </button>
+
+                    <!-- Dropdown -->
+
+                   <div
+    class="invisible absolute left-0 top-full mt-2 z-[9999] w-72 translate-y-5 rounded-2xl bg-white p-5 opacity-0 shadow-2xl transition duration-300 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 dark:bg-slate-900">
+                        <a href="../index.html"
+                            class="mb-4 flex rounded-xl p-3 transition hover:bg-gray-100 dark:hover:bg-slate-800">
+
+                            <div>
+
+                                <h3 class="font-semibold">
+                                    Men's Boutique
+                                </h3>
+
+                                <p class="text-sm text-gray-500">
+                                    Premium Fashion Collection
+                                </p>
+
+                            </div>
+
+                        </a>
+
+                        <a href="home-2.html"
+                            class="flex rounded-xl p-3 transition hover:bg-gray-100 dark:hover:bg-slate-800">
+
+                            <div>
+
+                                <h3 class="font-semibold">
+                                    Women's Boutique
+                                </h3>
+
+                                <p class="text-sm text-gray-500">
+                                    Luxury Fashion Collection
+                                </p>
+
+                            </div>
+
+                        </a>
+
+                    </div>
+
+                </li>
+
+                <!-- About -->
+
+                <li>
+
+                    <a href="about.html"
+                        class="font-medium text-slate-700 transition hover:text-black dark:text-gray-200">
+
+                        About
+
+                    </a>
+
+                </li>
+
+                <!-- Services -->
+
+                <li class="relative group">
+
+                    <button
+                        class="flex items-center gap-2 font-medium text-slate-700 transition hover:text-black dark:text-gray-200">
+
+                        Services
+
+                        <i
+                            class="fa-solid fa-chevron-down text-xs transition group-hover:rotate-180"></i>
+
+                    </button>
+
+                  <div class="absolute left-0 top-full mt-1 hidden w-64 rounded-2xl bg-white p-4 shadow-2xl z-[99999] group-hover:block dark:bg-slate-900">
+
+    <a href="services.html"
+        class="block rounded-lg px-4 py-3 hover:bg-gray-100 dark:hover:bg-slate-800">
+        Services
+    </a>
+
+    <a href="service-details.html"
+        class="mt-2 block rounded-lg px-4 py-3 hover:bg-gray-100 dark:hover:bg-slate-800">
+        Service Details
+    </a>
+
+</div>
+
+                </li>
+
+                <!-- Blog -->
+
+                <li class="relative group">
+
+                    <button
+                        class="flex items-center gap-2 font-medium text-slate-700 transition hover:text-black dark:text-gray-200">
+
+                        Blog
+
+                        <i
+                            class="fa-solid fa-chevron-down text-xs transition group-hover:rotate-180"></i>
+
+                    </button>
+
+                   <div class="absolute left-0 top-full mt-1 hidden w-64 rounded-2xl bg-white p-4 shadow-2xl z-[99999] group-hover:block dark:bg-slate-900">
+
+    <a href="blog.html"
+        class="block rounded-lg px-4 py-3 hover:bg-gray-100 dark:hover:bg-slate-800">
+        Blog
+    </a>
+
+    <a href="blog-details.html"
+        class="mt-2 block rounded-lg px-4 py-3 hover:bg-gray-100 dark:hover:bg-slate-800">
+        Blog Details
+    </a>
+
+</div>
+                </li>
+
+                <!-- Coming Soon -->
+
+                <li>
+
+                    <a href="coming-soon.html"
+                        class="font-medium text-slate-700 transition hover:text-black dark:text-gray-200">
+
+                        Coming Soon
+
+                    </a>
+
+                </li>
+
+                <!-- Contact -->
+
+                <li>
+
+                    <a href="contact.html"
+                        class="font-medium text-slate-700 transition hover:text-black dark:text-gray-200">
+
+                        Contact
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </nav>
+
+                <!-- Right Side -->
+        <div class="hidden items-center gap-4 lg:flex">
+
+            <!-- RTL / LTR Toggle -->
+            <button id="rtlToggle"
+class="flex items-center gap-2 rounded-full border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 transition-all duration-300 hover:border-black hover:bg-black hover:text-white dark:border-slate-700 dark:bg-slate-900 dark:text-white">
+
+<span id="directionText">LTR</span>
+
+<div class="h-4 w-px bg-slate-300"></div>
+
+<span>RTL</span>
+
+</button>
+
+            <!-- Theme Toggle -->
+            <button id="themeToggle"
+                class="group flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-700 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-black hover:bg-black hover:text-white dark:border-slate-700 dark:bg-slate-900 dark:text-white">
+                <i class="fa-solid fa-circle-half-stroke text-lg"></i>
+            </button>
+
+            <!-- Login -->
+            <a href="login.html"
+                class="flex items-center gap-2 rounded-full bg-black px-6 py-3 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-slate-800">
+
+                <i class="fa-regular fa-user"></i>
+
+                Login
+
+            </a>
+
+        </div>
+
+        <!-- Mobile Menu Button -->
+
+      <!-- Mobile Right Side -->
+<div class="flex items-center gap-3 lg:hidden">
+
+    <!-- RTL / LTR -->
+<button id="mobileRtlToggle"
+    class="flex h-10 items-center gap-2 rounded-full border border-slate-300 bg-white px-3 text-sm font-semibold text-slate-700 shadow-sm transition hover:bg-black hover:text-white">
+
+    <i class="fa-solid fa-right-left"></i>
+    <span id="mobileDirectionText">LTR</span>
+
+</button>
+
+    <!-- Theme -->
+    <button id="mobileThemeToggle"
+        class="flex h-11 w-11 items-center justify-center rounded-full border border-slate-300 bg-white shadow-sm transition hover:bg-black hover:text-white">
+
+        <i class="fa-solid fa-circle-half-stroke"></i>
+
+    </button>
+
+    <!-- Menu -->
+    <button id="menuBtn"
+        class="flex h-11 w-11 items-center justify-center rounded-full border border-slate-300 text-slate-700 transition hover:bg-black hover:text-white">
+
+        <i class="fa-solid fa-bars text-xl"></i>
+
+    </button>
+
+</div>
+
+    </div>
+
+</header>
+
+<!-- Mobile Navigation -->
+
+<div id="mobileMenu"
+    class="fixed top-0 right-[-100%] z-[999] h-screen w-80 overflow-y-auto bg-white shadow-2xl transition-all duration-500 dark:bg-slate-950">
+
+    <!-- Header -->
+
+    <div class="flex items-center justify-between border-b border-slate-200 p-6 dark:border-slate-700">
+
+        <h2 class="text-2xl font-bold">
+
+            Luxe Threads
+
+        </h2>
+
+        <div class="flex items-center gap-3">
+
+    <!-- RTL / LTR Switch -->
+  <button id="mobileRtlToggle"
+    class="flex h-11 w-11 items-center justify-center rounded-full border border-slate-300 bg-white shadow-sm transition hover:bg-black hover:text-white">
+
+    <i class="fa-solid fa-right-left"></i>
+
+</button>
+
+    <!-- Theme Button -->
+    <button id="themeToggle"
+        class="flex h-12 w-12 items-center justify-center rounded-full border border-slate-300 bg-white shadow-sm transition-all duration-300 hover:scale-105 hover:shadow-lg dark:border-slate-700 dark:bg-slate-900">
+
+        <i id="themeIcon" class="fa-solid fa-moon text-lg"></i>
+
+    </button>
+
+    <!-- Mobile Menu -->
+    <button id="menuToggle"
+        class="flex h-12 w-12 items-center justify-center rounded-full border border-slate-300 bg-white shadow-sm transition-all duration-300 hover:scale-105 hover:shadow-lg dark:border-slate-700 dark:bg-slate-900">
+
+        <i class="fa-solid fa-bars text-lg"></i>
+
+    </button>
+
+</div>
+    </div>
+
+    <!-- Mobile Links -->
+
+    <div class="space-y-2 p-6">
+
+        <a href="../index.html"
+            class="block rounded-xl px-4 py-3 font-medium transition hover:bg-slate-100 dark:hover:bg-slate-800">
+
+            Men's Boutique
+
+        </a>
+
+        <a href="home-2.html"
+            class="block rounded-xl px-4 py-3 font-medium transition hover:bg-slate-100 dark:hover:bg-slate-800">
+
+            Women's Boutique
+
+        </a>
+
+        <a href="about.html"
+            class="block rounded-xl px-4 py-3 font-medium transition hover:bg-slate-100 dark:hover:bg-slate-800">
+
+            About
+
+        </a>
+
+        <a href="services.html"
+            class="block rounded-xl px-4 py-3 font-medium transition hover:bg-slate-100 dark:hover:bg-slate-800">
+
+            Services
+
+        </a>
+
+        <a href="blog.html"
+            class="block rounded-xl px-4 py-3 font-medium transition hover:bg-slate-100 dark:hover:bg-slate-800">
+
+            Blog
+
+        </a>
+
+        <a href="coming-soon.html"
+            class="block rounded-xl px-4 py-3 font-medium transition hover:bg-slate-100 dark:hover:bg-slate-800">
+
+            Coming Soon
+
+        </a>
+
+        <a href="contact.html"
+            class="block rounded-xl px-4 py-3 font-medium transition hover:bg-slate-100 dark:hover:bg-slate-800">
+
+            Contact
+
+        </a>
+
+        <a href="login.html"
+            class="mt-6 flex items-center justify-center gap-2 rounded-full bg-black py-3 font-semibold text-white transition hover:bg-slate-800">
+
+            <i class="fa-regular fa-user"></i>
+
+            Login
+
+        </a>
+
+    </div>
+
+</div>
+<!--==================== HEADER END ====================-->
+
+<!------------------------------------------------>
+
+<script src="../assets/js/main.js"></script>
+
+<!------------------------------------------------>
+
+<!--==================== CASUAL SHIRTS HERO ====================-->
+<section class="relative overflow-hidden bg-gradient-to-br from-white via-blue-50 to-slate-100 dark:from-slate-950 dark:via-slate-900 dark:to-slate-950 pt-36 pb-20">
+
+    <!-- Decorative Circles -->
+    <div class="absolute top-10 left-10 w-48 h-48 bg-blue-200/30 rounded-full blur-3xl"></div>
+    <div class="absolute bottom-10 right-10 w-64 h-64 bg-sky-300/20 rounded-full blur-3xl"></div>
+
+    <div class="relative max-w-7xl mx-auto px-6 lg:px-8">
+
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+            <!-- Left Content -->
+            <div>
+
+                <span class="inline-block bg-blue-100 dark:bg-slate-800 text-blue-700 dark:text-blue-400 px-5 py-2 rounded-full text-sm font-semibold tracking-wide">
+                    Everyday Collection
+                </span>
+
+                <h1 class="mt-6 text-5xl lg:text-6xl font-extrabold text-slate-900 dark:text-white leading-tight">
+                    Casual Shirts
+                    <span class="text-blue-600 block">Comfort Meets Style</span>
+                </h1>
+
+                <p class="mt-6 text-lg text-gray-600 dark:text-gray-300 leading-8 max-w-xl">
+                    Discover our latest collection of casual shirts crafted for
+                    everyday comfort. From classic cotton styles to modern oversized
+                    fits, find the perfect shirt for work, weekends, and everything
+                    in between.
+                </p>
+
+                <!-- Stats -->
+                <div class="grid grid-cols-3 gap-6 mt-10">
+
+                    <div>
+                        <h3 class="text-3xl font-bold text-slate-900 dark:text-white">
+                            120+
+                        </h3>
+                        <p class="text-gray-500 dark:text-gray-400 mt-2">
+                            Shirt Designs
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-3xl font-bold text-slate-900 dark:text-white">
+                            15+
+                        </h3>
+                        <p class="text-gray-500 dark:text-gray-400 mt-2">
+                            Fabric Choices
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-3xl font-bold text-slate-900 dark:text-white">
+                            100%
+                        </h3>
+                        <p class="text-gray-500 dark:text-gray-400 mt-2">
+                            Premium Quality
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Right Image -->
+            <div class="relative">
+
+                <img src="../assets/images/c66.jpg"
+                     alt="Casual Shirts"
+                     class="rounded-[30px] shadow-2xl w-full h-[650px] object-cover">
+
+                <!-- Floating Card -->
+                <div class="absolute bottom-8 left-8 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md rounded-2xl px-6 py-4 shadow-xl">
+
+                    <h4 class="text-lg font-bold text-slate-900 dark:text-white">
+                        New Arrivals
+                    </h4>
+
+                    <p class="text-gray-600 dark:text-gray-300 mt-1">
+                        Cotton • Linen • Checked • Oversized
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--==================== CASUAL SHIRT COLLECTION ====================-->
+<section class="py-20 bg-white dark:bg-slate-950">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <div class="text-center mb-14">
+
+            <span class="uppercase tracking-[4px] text-blue-600 font-semibold">
+                Everyday Fashion
+            </span>
+
+            <h2 class="text-5xl font-bold text-slate-900 dark:text-white mt-4">
+                Casual Shirt Collection
+            </h2>
+
+            <p class="mt-5 max-w-3xl mx-auto text-lg text-gray-600 dark:text-gray-300">
+                Comfortable, stylish, and versatile shirts designed for work,
+                weekends, travel, and every casual occasion.
+            </p>
+
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+            <!-- Card 1 -->
+            <div class="bg-white dark:bg-slate-900 rounded-3xl shadow-lg overflow-hidden">
+
+                <img src="../assets/images/c67.jpg"
+                     class="h-72 w-full object-cover">
+
+                <div class="p-6">
+
+                    <h3 class="text-xl font-bold text-slate-900 dark:text-white">
+                        Cotton Shirts
+                    </h3>
+
+                    <p class="mt-3 text-gray-600 dark:text-gray-300">
+                        Soft, breathable cotton shirts for daily comfort.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bg-white dark:bg-slate-900 rounded-3xl shadow-lg overflow-hidden">
+
+                <img src="../assets/images/c68.jpg"
+                     class="h-72 w-full object-cover">
+
+                <div class="p-6">
+
+                    <h3 class="text-xl font-bold text-slate-900 dark:text-white">
+                        Linen Shirts
+                    </h3>
+
+                    <p class="mt-3 text-gray-600 dark:text-gray-300">
+                        Lightweight linen styles perfect for warm weather.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-white dark:bg-slate-900 rounded-3xl shadow-lg overflow-hidden">
+
+                <img src="../assets/images/c69.jpg"
+                     class="h-72 w-full object-cover">
+
+                <div class="p-6">
+
+                    <h3 class="text-xl font-bold text-slate-900 dark:text-white">
+                        Checked Shirts
+                    </h3>
+
+                    <p class="mt-3 text-gray-600 dark:text-gray-300">
+                        Modern check patterns for a smart casual look.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Card 4 -->
+            <div class="bg-white dark:bg-slate-900 rounded-3xl shadow-lg overflow-hidden">
+
+                <img src="../assets/images/c70.jpg"
+                     class="h-72 w-full object-cover">
+
+                <div class="p-6">
+
+                    <h3 class="text-xl font-bold text-slate-900 dark:text-white">
+                        Oversized Shirts
+                    </h3>
+
+                    <p class="mt-3 text-gray-600 dark:text-gray-300">
+                        Relaxed-fit shirts inspired by contemporary street fashion.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!---------------------------------------------->
+
+
+<!--==================== FIND YOUR STYLE ====================-->
+<section class="py-20 bg-slate-50 dark:bg-slate-900">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+            <!-- Image -->
+            <div>
+
+                <img src="../assets/images/c71.jpg"
+                    alt="Casual Shirt Style"
+                    class="w-full h-[550px] object-cover rounded-3xl shadow-xl">
+
+            </div>
+
+            <!-- Content -->
+            <div>
+
+                <span class="uppercase tracking-[4px] text-blue-600 font-semibold">
+                    Style Guide
+                </span>
+
+                <h2 class="text-5xl font-bold text-slate-900 dark:text-white mt-4">
+                    Find Your Everyday Style
+                </h2>
+
+                <p class="mt-6 text-lg leading-8 text-gray-600 dark:text-gray-300">
+                    Casual shirts are designed to keep you looking confident and
+                    comfortable wherever you go. From office Fridays to weekend
+                    outings, our collection offers versatile styles that pair
+                    effortlessly with jeans, chinos, or shorts.
+                </p>
+
+                <div class="mt-10 space-y-6">
+
+                    <div class="bg-white dark:bg-slate-800 rounded-2xl p-6 shadow">
+
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white">
+                            ✔ Premium Cotton Comfort
+                        </h3>
+
+                        <p class="mt-2 text-gray-600 dark:text-gray-300">
+                            Breathable fabrics that keep you cool throughout the day.
+                        </p>
+
+                    </div>
+
+                    <div class="bg-white dark:bg-slate-800 rounded-2xl p-6 shadow">
+
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white">
+                            ✔ Modern Fits
+                        </h3>
+
+                        <p class="mt-2 text-gray-600 dark:text-gray-300">
+                            Available in Regular, Slim, and Relaxed fits to match your style.
+                        </p>
+
+                    </div>
+
+                    <div class="bg-white dark:bg-slate-800 rounded-2xl p-6 shadow">
+
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white">
+                            ✔ Easy to Style
+                        </h3>
+
+                        <p class="mt-2 text-gray-600 dark:text-gray-300">
+                            Pair with denim, chinos, or shorts for a fresh and effortless look.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-------------------------------------------------------->
