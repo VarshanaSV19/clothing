@@ -37,8 +37,8 @@
                     <ul class="flex items-center gap-10">
                         ${dropdown("Home", [[`${pageRoot}index.html`, "Men's Boutique"], ["home-2.html", "Women's Boutique"]])}
                         <li>${navLink("about.html", "About")}</li>
-                        ${dropdown("Services", [["services.html", "Services"], ["service-details.html", "Service Details"]])}
-                        ${dropdown("Blog", [["blog.html", "Blog"], ["blog-details.html", "Blog Details"]])}
+                        <li>${navLink("services.html", "Services")}</li>
+                        <li>${navLink("blog.html", "Blog")}</li>
                         <li>${navLink("coming-soon.html", "Coming Soon")}</li>
                         <li>${navLink("contact.html", "Contact")}</li>
                     </ul>

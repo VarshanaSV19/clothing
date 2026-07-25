@@ -2,6 +2,32 @@
         LUXE THREADS - SHARED NAVIGATION AND THEME
 =========================================================*/
 
+// This file is loaded directly after the header. Convert legacy Services and
+// Blog dropdown markup immediately, before the browser can paint it.
+(() => {
+    const isPageFile = /\/pages\//i.test(window.location.pathname.replace(/\\/g, "/"));
+    const routePrefix = isPageFile ? "" : "pages/";
+
+    document.querySelectorAll("#navbar nav li.group").forEach((item) => {
+        const label = item.querySelector("button")?.textContent.replace(/\s+/g, " ").trim();
+        const href = label === "Services"
+            ? `${routePrefix}services.html`
+            : label === "Blog"
+                ? `${routePrefix}blog.html`
+                : null;
+        if (!href) return;
+
+        const link = document.createElement("a");
+        link.href = href;
+        link.textContent = label;
+        link.className = "font-medium text-slate-700 transition hover:text-black dark:text-gray-200";
+
+        const replacement = document.createElement("li");
+        replacement.appendChild(link);
+        item.replaceWith(replacement);
+    });
+})();
+
 document.addEventListener("DOMContentLoaded", () => {
     // Shared fallback for header controls and mobile-menu text that pre-dates
     // the dark: Tailwind utilities in a few page templates.
@@ -107,6 +133,23 @@ document.addEventListener("DOMContentLoaded", () => {
         "men's fashion": `${routePrefix}blog.html`
     };
 
+    // Services and Blog are single destinations. Replace only those legacy
+    // dropdowns, leaving the Home dropdown and the remaining navigation intact.
+    document.querySelectorAll("#navbar nav li.group").forEach((item) => {
+        const label = item.querySelector("button")?.textContent.replace(/\s+/g, " ").trim();
+        const destination = label === "Services" ? routes.services : label === "Blog" ? routes.blog : null;
+        if (!destination) return;
+
+        const link = document.createElement("a");
+        link.href = destination;
+        link.textContent = label;
+        link.className = "font-medium text-slate-700 transition hover:text-black dark:text-gray-200";
+
+        const replacement = document.createElement("li");
+        replacement.appendChild(link);
+        item.replaceWith(replacement);
+    });
+
     // The logo is present on every page. Give the complete logo (including the
     // shirt icon) one reliable home destination instead of depending on the
     // relative URL that was written into each individual template.
@@ -136,20 +179,8 @@ document.addEventListener("DOMContentLoaded", () => {
                 ]
             },
             ["About", routes.about],
-            {
-                label: "Services",
-                items: [
-                    ["Services", routes.services],
-                    ["Service Details", routes["service details"]]
-                ]
-            },
-            {
-                label: "Blog",
-                items: [
-                    ["Blog", routes.blog],
-                    ["Blog Details", routes["blog details"]]
-                ]
-            },
+            ["Services", routes.services],
+            ["Blog", routes.blog],
             ["Coming Soon", routes["coming soon"]],
             ["Contact", routes.contact]
         ];
