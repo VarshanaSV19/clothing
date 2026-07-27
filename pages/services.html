@@ -20,6 +20,20 @@
         }
     </script>
 
+    <style>
+        #services-hero {
+            background-image:
+                linear-gradient(rgba(255, 255, 255, 0.82), rgba(255, 255, 255, 0.82)),
+                url('../assets/images/c20.jpg');
+        }
+
+        html.dark #services-hero {
+            background-image:
+                linear-gradient(rgba(2, 6, 23, 0.86), rgba(2, 6, 23, 0.86)),
+                url('../assets/images/c20.jpg');
+        }
+    </style>
+
 </head>
 
 <body>
@@ -410,8 +424,8 @@ class="flex items-center gap-2 rounded-full border border-slate-300 bg-white px-
 
 
 <!-- ==================== SERVICES HERO SECTION START ==================== -->
-<section class="relative overflow-hidden bg-cover bg-center bg-no-repeat pt-20 pb-20"
-    style="background-image: linear-gradient(rgba(255, 255, 255, 0.82), rgba(255, 255, 255, 0.82)), url('../assets/images/c20.jpg');">
+<section id="services-hero"
+    class="relative overflow-hidden bg-cover bg-center bg-no-repeat pt-20 pb-20">
 
 <!-- Background Blur -->
     <div class="absolute -top-20 -left-20 h-72 w-72 rounded-full bg-rose-200/40 blur-3xl dark:bg-rose-900/20"></div>
@@ -687,251 +701,279 @@ class="flex items-center gap-2 rounded-full border border-slate-300 bg-white px-
 
 </section>
 <!-- ==================== OUR SERVICES SECTION END ==================== -->
+<!-- ==================== WHY LUXE THREADS START ==================== -->
+<section class="relative overflow-hidden bg-rose-50 py-20 dark:bg-slate-950">
+
+    <div class="absolute left-0 top-0 h-72 w-72 rounded-full bg-rose-300/20 blur-3xl"></div>
+
+    <div class="absolute bottom-0 right-0 h-80 w-80 rounded-full bg-pink-300/20 blur-3xl"></div>
 
 
-<!-- ==================== HOW OUR SERVICE WORKS START ==================== -->
-<section class="bg-slate-50 py-20 dark:bg-slate-900">
+    <div class="relative mx-auto max-w-7xl px-6 lg:px-8">
 
-    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+        <div class="grid items-center gap-14 lg:grid-cols-2">
 
-        <!-- Section Heading -->
-        <div class="mx-auto max-w-3xl text-center">
+            <!-- Left Showcase -->
+            <div class="relative">
 
-            <span
-                class="inline-flex items-center gap-2 rounded-full bg-rose-100 px-5 py-2 text-sm font-semibold text-rose-600 dark:bg-rose-900/30 dark:text-rose-400">
+                <div class="rounded-[2.5rem] bg-gradient-to-br from-rose-500 via-pink-500 to-fuchsia-600 p-1 shadow-2xl">
 
-                <i class="fa-solid fa-gears"></i>
-                How It Works
+                    <div class="relative overflow-hidden rounded-[2.3rem] bg-slate-950 p-8 sm:p-10">
 
-            </span>
+                        <!-- Decorative Elements -->
+                        <div class="absolute -right-16 -top-16 h-48 w-48 rounded-full border-[35px] border-white/5"></div>
 
-            <h2 class="mt-5 text-4xl font-extrabold text-slate-900 dark:text-white">
+                        <div class="absolute -bottom-20 -left-20 h-56 w-56 rounded-full bg-rose-500/10"></div>
 
-                Shop in
-                <span class="bg-gradient-to-r from-rose-500 to-pink-600 bg-clip-text text-transparent">
-                    4 Easy Steps
-                </span>
 
-            </h2>
+                        <div class="relative">
 
-            <p class="mt-5 text-lg leading-8 text-slate-600 dark:text-slate-300">
+                            <span class="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm font-semibold text-rose-300 backdrop-blur">
 
-                Enjoy a smooth shopping experience from browsing to doorstep delivery.
+                                <i class="fa-solid fa-sparkles"></i>
+                                Luxe Collection
 
-            </p>
+                            </span>
 
-        </div>
 
-        <!-- Steps -->
-        <div class="mt-16 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+                            <h2 class="mt-7 text-4xl font-extrabold leading-tight text-white sm:text-5xl">
 
-            <!-- Step 1 -->
-            <div class="group rounded-3xl bg-white p-6 text-center shadow-md transition duration-300 hover:-translate-y-2 hover:shadow-xl dark:bg-slate-950">
+                                Style That Feels
 
-                <div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-rose-100 text-rose-600 group-hover:bg-rose-600 group-hover:text-white">
+                                <span class="text-rose-400">
+                                    Uniquely Yours
+                                </span>
 
-                    <i class="fa-solid fa-magnifying-glass text-xl"></i>
+                            </h2>
+
+
+                            <p class="mt-5 max-w-lg text-lg leading-8 text-slate-300">
+
+                                Discover thoughtfully designed fashion made to bring
+                                elegance, confidence, and comfort into every part of
+                                your lifestyle.
+
+                            </p>
+
+
+                            <!-- Fashion Tags -->
+                            <div class="mt-8 flex flex-wrap gap-3">
+
+                                <span class="rounded-full border border-white/15 bg-white/10 px-4 py-2 text-sm text-white">
+                                    Everyday Essentials
+                                </span>
+
+                                <span class="rounded-full border border-white/15 bg-white/10 px-4 py-2 text-sm text-white">
+                                    Occasion Wear
+                                </span>
+
+                                <span class="rounded-full border border-white/15 bg-white/10 px-4 py-2 text-sm text-white">
+                                    Seasonal Styles
+                                </span>
+
+                                <span class="rounded-full border border-white/15 bg-white/10 px-4 py-2 text-sm text-white">
+                                    Premium Basics
+                                </span>
+
+                            </div>
+
+
+                            <!-- Main CTA -->
+                            <div class="mt-9 flex flex-wrap items-center gap-4">
+
+                               
+                            </div>
+
+
+                            <!-- Mini Stats -->
+                            <div class="mt-10 grid grid-cols-3 gap-3 border-t border-white/10 pt-8">
+
+                                <div>
+                                    <h3 class="text-2xl font-bold text-white">
+                                        500+
+                                    </h3>
+
+                                    <p class="mt-1 text-xs text-slate-400">
+                                        Styles
+                                    </p>
+                                </div>
+
+                                <div class="border-x border-white/10 px-4">
+                                    <h3 class="text-2xl font-bold text-white">
+                                        15K+
+                                    </h3>
+
+                                    <p class="mt-1 text-xs text-slate-400">
+                                        Customers
+                                    </p>
+                                </div>
+
+                                <div>
+                                    <h3 class="text-2xl font-bold text-white">
+                                        4.9
+                                    </h3>
+
+                                    <p class="mt-1 text-xs text-slate-400">
+                                        Rating
+                                    </p>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
 
                 </div>
 
-                <span class="mt-5 inline-block rounded-full bg-rose-100 px-3 py-1 text-xs font-bold text-rose-600 dark:bg-rose-900/30 dark:text-rose-400">
-                    STEP 01
-                </span>
 
-                <h3 class="mt-4 text-xl font-bold text-slate-900 dark:text-white">
-                    Browse
-                </h3>
+                <!-- Floating Label -->
+                <div class="absolute -bottom-5 right-5 hidden items-center gap-3 rounded-2xl bg-white px-5 py-4 shadow-xl dark:bg-slate-900 sm:flex">
 
-                <p class="mt-3 text-sm leading-6 text-slate-600 dark:text-slate-400">
-                    Explore our latest collections and discover styles that match your personality.
-                </p>
+                    <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-rose-100 text-rose-600 dark:bg-rose-900/30 dark:text-rose-400">
 
-            </div>
+                        <i class="fa-solid fa-crown"></i>
 
-            <!-- Step 2 -->
-            <div class="group rounded-3xl bg-white p-6 text-center shadow-md transition duration-300 hover:-translate-y-2 hover:shadow-xl dark:bg-slate-950">
+                    </div>
 
-                <div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-rose-100 text-rose-600 group-hover:bg-rose-600 group-hover:text-white">
+                    <div>
+                        <p class="text-xs text-slate-500 dark:text-slate-400">
+                            Premium Fashion
+                        </p>
 
-                    <i class="fa-solid fa-cart-shopping text-xl"></i>
-
-                </div>
-
-                <span class="mt-5 inline-block rounded-full bg-rose-100 px-3 py-1 text-xs font-bold text-rose-600 dark:bg-rose-900/30 dark:text-rose-400">
-                    STEP 02
-                </span>
-
-                <h3 class="mt-4 text-xl font-bold text-slate-900 dark:text-white">
-                    Select
-                </h3>
-
-                <p class="mt-3 text-sm leading-6 text-slate-600 dark:text-slate-400">
-                    Choose your preferred size, color, and quantity before adding items to your cart.
-                </p>
-
-            </div>
-
-            <!-- Step 3 -->
-            <div class="group rounded-3xl bg-white p-6 text-center shadow-md transition duration-300 hover:-translate-y-2 hover:shadow-xl dark:bg-slate-950">
-
-                <div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-rose-100 text-rose-600 group-hover:bg-rose-600 group-hover:text-white">
-
-                    <i class="fa-solid fa-credit-card text-xl"></i>
+                        <p class="font-bold text-slate-900 dark:text-white">
+                            Made with Care
+                        </p>
+                    </div>
 
                 </div>
 
-                <span class="mt-5 inline-block rounded-full bg-rose-100 px-3 py-1 text-xs font-bold text-rose-600 dark:bg-rose-900/30 dark:text-rose-400">
-                    STEP 03
-                </span>
-
-                <h3 class="mt-4 text-xl font-bold text-slate-900 dark:text-white">
-                    Checkout
-                </h3>
-
-                <p class="mt-3 text-sm leading-6 text-slate-600 dark:text-slate-400">
-                    Complete your purchase securely using our fast and trusted payment process.
-                </p>
-
             </div>
 
-            <!-- Step 4 -->
-            <div class="group rounded-3xl bg-white p-6 text-center shadow-md transition duration-300 hover:-translate-y-2 hover:shadow-xl dark:bg-slate-950">
 
-                <div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-rose-100 text-rose-600 group-hover:bg-rose-600 group-hover:text-white">
-
-                    <i class="fa-solid fa-truck-fast text-xl"></i>
-
-                </div>
-
-                <span class="mt-5 inline-block rounded-full bg-rose-100 px-3 py-1 text-xs font-bold text-rose-600 dark:bg-rose-900/30 dark:text-rose-400">
-                    STEP 04
-                </span>
-
-                <h3 class="mt-4 text-xl font-bold text-slate-900 dark:text-white">
-                    Delivery
-                </h3>
-
-                <p class="mt-3 text-sm leading-6 text-slate-600 dark:text-slate-400">
-                    Sit back while we deliver your favorite fashion items quickly and safely.
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-<!-- ==================== HOW OUR SERVICE WORKS END ==================== -->
-<!-- ==================== OUR CAPABILITIES ==================== -->
-<section class="py-20 bg-white dark:bg-slate-900">
-    <div class="max-w-7xl mx-auto px-6">
-
-        <div class="grid lg:grid-cols-2 gap-16 items-center">
-
-            <!-- Left Side -->
+            <!-- Right Features -->
             <div>
-                <span
-                    class="inline-flex items-center rounded-full bg-blue-100 px-4 py-2 text-sm font-semibold text-blue-700 dark:bg-blue-900/30 dark:text-blue-300">
-                    Our Capabilities
+
+                <span class="inline-flex items-center gap-2 rounded-full bg-rose-100 px-5 py-2 text-sm font-semibold text-rose-600 dark:bg-rose-900/30 dark:text-rose-400">
+
+                    <i class="fa-solid fa-gem"></i>
+                    Why Luxe Threads
+
                 </span>
 
-                <h2 class="mt-6 text-4xl font-bold text-slate-900 dark:text-white leading-tight">
-                    Built for Every Printing Requirement
+
+                <h2 class="mt-6 text-4xl font-extrabold leading-tight text-slate-900 dark:text-white">
+
+                    More Than Clothing,
+
+                    <span class="bg-gradient-to-r from-rose-500 to-pink-600 bg-clip-text text-transparent">
+                        A Complete Style Experience
+                    </span>
+
                 </h2>
 
-                <p class="mt-6 text-lg text-slate-600 dark:text-slate-400 leading-8">
-                    Whether you need business documents, marketing materials, or custom merchandise,
-                    we combine modern printing technology with skilled craftsmanship to deliver
-                    exceptional quality every time.
+
+                <p class="mt-5 text-lg leading-8 text-slate-600 dark:text-slate-300">
+
+                    Every Luxe Threads collection is designed to offer premium
+                    quality, effortless styling, and dependable service.
+
                 </p>
 
-                <div class="mt-10 space-y-6">
 
-                    <div class="flex gap-4">
-                        <div
-                            class="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-100 text-blue-600 dark:bg-blue-900/30">
-                            <i class="fa-solid fa-circle-check"></i>
+                <div class="mt-10 space-y-4">
+
+                    <!-- Feature -->
+                    <div class="group flex items-center gap-5 rounded-2xl border border-slate-200 bg-white p-5 transition duration-300 hover:border-rose-400 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900">
+
+                        <div class="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-2xl bg-rose-100 text-xl text-rose-600 transition group-hover:bg-rose-600 group-hover:text-white dark:bg-rose-900/30 dark:text-rose-400">
+
+                            <i class="fa-solid fa-pen-ruler"></i>
+
                         </div>
 
                         <div>
-                            <h4 class="font-semibold text-lg text-slate-900 dark:text-white">
-                                High-Resolution Printing
-                            </h4>
-                            <p class="text-slate-600 dark:text-slate-400">
-                                Crisp images, sharp text, and vibrant colours for every project.
+                            <h3 class="text-lg font-bold text-slate-900 dark:text-white">
+                                Thoughtful Designs
+                            </h3>
+
+                            <p class="mt-1 text-sm leading-6 text-slate-600 dark:text-slate-400">
+                                Carefully designed pieces that balance modern trends
+                                with timeless elegance.
                             </p>
                         </div>
+
                     </div>
 
-                    <div class="flex gap-4">
-                        <div
-                            class="flex h-12 w-12 items-center justify-center rounded-xl bg-green-100 text-green-600 dark:bg-green-900/30">
-                            <i class="fa-solid fa-circle-check"></i>
+
+                    <!-- Feature -->
+                    <div class="group flex items-center gap-5 rounded-2xl border border-slate-200 bg-white p-5 transition duration-300 hover:border-rose-400 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900">
+
+                        <div class="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-2xl bg-purple-100 text-xl text-purple-600 transition group-hover:bg-purple-600 group-hover:text-white dark:bg-purple-900/30 dark:text-purple-400">
+
+                            <i class="fa-solid fa-feather"></i>
+
                         </div>
 
                         <div>
-                            <h4 class="font-semibold text-lg text-slate-900 dark:text-white">
-                                Premium Materials
-                            </h4>
-                            <p class="text-slate-600 dark:text-slate-400">
-                                Choose from premium paper, vinyl, canvas, and specialty finishes.
+                            <h3 class="text-lg font-bold text-slate-900 dark:text-white">
+                                Soft Premium Fabrics
+                            </h3>
+
+                            <p class="mt-1 text-sm leading-6 text-slate-600 dark:text-slate-400">
+                                Fabrics selected for comfort, durability, softness,
+                                and a refined finish.
                             </p>
                         </div>
+
                     </div>
 
-                    <div class="flex gap-4">
-                        <div
-                            class="flex h-12 w-12 items-center justify-center rounded-xl bg-purple-100 text-purple-600 dark:bg-purple-900/30">
-                            <i class="fa-solid fa-circle-check"></i>
+
+                    <!-- Feature -->
+                    <div class="group flex items-center gap-5 rounded-2xl border border-slate-200 bg-white p-5 transition duration-300 hover:border-rose-400 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900">
+
+                        <div class="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-2xl bg-amber-100 text-xl text-amber-600 transition group-hover:bg-amber-500 group-hover:text-white dark:bg-amber-900/30 dark:text-amber-400">
+
+                            <i class="fa-solid fa-ruler"></i>
+
                         </div>
 
                         <div>
-                            <h4 class="font-semibold text-lg text-slate-900 dark:text-white">
-                                Flexible Order Sizes
-                            </h4>
-                            <p class="text-slate-600 dark:text-slate-400">
-                                From a single copy to bulk commercial orders, we handle it all.
+                            <h3 class="text-lg font-bold text-slate-900 dark:text-white">
+                                Flattering Fits
+                            </h3>
+
+                            <p class="mt-1 text-sm leading-6 text-slate-600 dark:text-slate-400">
+                                Comfortable fits designed to complement different
+                                styles, shapes, and occasions.
                             </p>
                         </div>
+
                     </div>
 
-                </div>
-            </div>
 
-            <!-- Right Side -->
-            <div class="grid grid-cols-2 gap-6">
+                    <!-- Feature -->
+                    <div class="group flex items-center gap-5 rounded-2xl border border-slate-200 bg-white p-5 transition duration-300 hover:border-rose-400 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900">
 
-                <div
-                    class="rounded-3xl bg-slate-100 dark:bg-slate-800 p-8 text-center shadow-sm hover:shadow-xl transition">
-                    <h3 class="text-5xl font-bold text-blue-600">25K+</h3>
-                    <p class="mt-3 text-slate-600 dark:text-slate-400">
-                        Projects Completed
-                    </p>
-                </div>
+                        <div class="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-2xl bg-green-100 text-xl text-green-600 transition group-hover:bg-green-600 group-hover:text-white dark:bg-green-900/30 dark:text-green-400">
 
-                <div
-                    class="rounded-3xl bg-blue-600 p-8 text-center text-white shadow-lg hover:-translate-y-2 transition">
-                    <h3 class="text-5xl font-bold">99%</h3>
-                    <p class="mt-3 text-blue-100">
-                        Customer Satisfaction
-                    </p>
-                </div>
+                            <i class="fa-solid fa-box-open"></i>
 
-                <div
-                    class="rounded-3xl bg-slate-900 text-white p-8 text-center shadow-lg hover:-translate-y-2 transition">
-                    <h3 class="text-5xl font-bold">24H</h3>
-                    <p class="mt-3 text-slate-300">
-                        Fast Turnaround
-                    </p>
-                </div>
+                        </div>
 
-                <div
-                    class="rounded-3xl bg-slate-100 dark:bg-slate-800 p-8 text-center shadow-sm hover:shadow-xl transition">
-                    <h3 class="text-5xl font-bold text-green-600">100+</h3>
-                    <p class="mt-3 text-slate-600 dark:text-slate-400">
-                        Print Products
-                    </p>
+                        <div>
+                            <h3 class="text-lg font-bold text-slate-900 dark:text-white">
+                                Beautifully Delivered
+                            </h3>
+
+                            <p class="mt-1 text-sm leading-6 text-slate-600 dark:text-slate-400">
+                                Every order is quality checked, carefully packed,
+                                and delivered securely.
+                            </p>
+                        </div>
+
+                    </div>
+
                 </div>
 
             </div>
@@ -939,146 +981,291 @@ class="flex items-center gap-2 rounded-full border border-slate-300 bg-white px-
         </div>
 
     </div>
+
 </section>
-<!------------------------------------------------------------------------->
+<!-- ==================== WHY LUXE THREADS END ==================== -->
+ <!-- ==================== LUXE THREADS EXPERIENCE START ==================== -->
+<section class="relative overflow-hidden bg-white py-20 dark:bg-slate-950">
 
+    <!-- Background Decorations -->
+    <div class="absolute -left-24 top-20 h-72 w-72 rounded-full bg-rose-200/40 blur-3xl dark:bg-rose-900/20"></div>
+    <div class="absolute -right-24 bottom-10 h-72 w-72 rounded-full bg-pink-200/40 blur-3xl dark:bg-pink-900/20"></div>
 
-
-<!-- ==================== WHY CHOOSE OUR SERVICES START ==================== -->
-<section class="bg-white py-20 dark:bg-slate-950">
-
-    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+    <div class="relative mx-auto max-w-7xl px-6 lg:px-8">
 
         <!-- Heading -->
         <div class="mx-auto max-w-3xl text-center">
 
-            <span class="inline-flex items-center gap-2 rounded-full bg-rose-100 px-5 py-2 text-sm font-semibold text-rose-600 dark:bg-rose-900/30 dark:text-rose-400">
+            <span class="inline-flex items-center gap-2 rounded-full border border-rose-200 bg-rose-50 px-5 py-2 text-sm font-semibold text-rose-600 dark:border-rose-900 dark:bg-rose-900/20 dark:text-rose-400">
 
-                <i class="fa-solid fa-award"></i>
-                Why Choose Us
+                <i class="fa-solid fa-shirt"></i>
+                The Luxe Threads Experience
 
             </span>
 
-            <h2 class="mt-5 text-4xl font-extrabold text-slate-900 dark:text-white">
+            <h2 class="mt-6 text-4xl font-extrabold leading-tight text-slate-900 dark:text-white sm:text-5xl">
 
-                Premium Service,
+                Style Crafted for
+
                 <span class="bg-gradient-to-r from-rose-500 to-pink-600 bg-clip-text text-transparent">
-                    Exceptional Experience
+                    Every Moment
                 </span>
 
             </h2>
 
             <p class="mt-5 text-lg leading-8 text-slate-600 dark:text-slate-300">
 
-                We are committed to delivering quality fashion, outstanding service,
-                and a seamless shopping experience for every customer.
+                From selecting premium fabrics to delivering beautifully finished
+                fashion, every Luxe Threads product is created with care, comfort,
+                and timeless style.
 
             </p>
 
         </div>
 
-        <!-- Feature Cards -->
-        <div class="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
 
-            <!-- Card -->
-            <div class="group rounded-3xl border border-slate-200 bg-white p-6 shadow-md transition duration-300 hover:-translate-y-2 hover:border-rose-500 hover:shadow-xl dark:border-slate-800 dark:bg-slate-900">
+        <!-- Main Layout -->
+        <div class="mt-16 grid gap-8 lg:grid-cols-[1.1fr_0.9fr]">
 
-                <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-rose-100 text-rose-600 transition group-hover:bg-rose-600 group-hover:text-white">
-                    <i class="fa-solid fa-medal text-xl"></i>
+            <!-- Left Fashion Journey -->
+            <div class="rounded-[2rem] border border-slate-200 bg-slate-50 p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:p-10">
+
+                <div class="space-y-5">
+
+                    <!-- Item 01 -->
+                    <div class="group flex gap-5 rounded-2xl bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg dark:bg-slate-800">
+
+                        <div class="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-2xl bg-rose-100 text-xl text-rose-600 transition group-hover:bg-rose-600 group-hover:text-white dark:bg-rose-900/30 dark:text-rose-400">
+
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+                        </div>
+
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-900 dark:text-white">
+                                Trend-Inspired Designs
+                            </h3>
+
+                            <p class="mt-2 leading-7 text-slate-600 dark:text-slate-400">
+                                Modern silhouettes and timeless designs created for
+                                everyday wear, work, celebrations, and special occasions.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Item 02 -->
+                    <div class="group flex gap-5 rounded-2xl bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg dark:bg-slate-800">
+
+                        <div class="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-2xl bg-purple-100 text-xl text-purple-600 transition group-hover:bg-purple-600 group-hover:text-white dark:bg-purple-900/30 dark:text-purple-400">
+
+                            <i class="fa-solid fa-feather-pointed"></i>
+
+                        </div>
+
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-900 dark:text-white">
+                                Premium Fabric Selection
+                            </h3>
+
+                            <p class="mt-2 leading-7 text-slate-600 dark:text-slate-400">
+                                Carefully selected fabrics provide lasting comfort,
+                                softness, durability, and an elegant premium finish.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Item 03 -->
+                    <div class="group flex gap-5 rounded-2xl bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg dark:bg-slate-800">
+
+                        <div class="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-2xl bg-amber-100 text-xl text-amber-600 transition group-hover:bg-amber-500 group-hover:text-white dark:bg-amber-900/30 dark:text-amber-400">
+
+                            <i class="fa-solid fa-ruler-combined"></i>
+
+                        </div>
+
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-900 dark:text-white">
+                                Comfortable Fits
+                            </h3>
+
+                            <p class="mt-2 leading-7 text-slate-600 dark:text-slate-400">
+                                Thoughtfully designed fits and inclusive sizing help
+                                every customer feel comfortable and confident.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Item 04 -->
+                    <div class="group flex gap-5 rounded-2xl bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg dark:bg-slate-800">
+
+                        <div class="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-2xl bg-green-100 text-xl text-green-600 transition group-hover:bg-green-600 group-hover:text-white dark:bg-green-900/30 dark:text-green-400">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                        </div>
+
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-900 dark:text-white">
+                                Quality Checked
+                            </h3>
+
+                            <p class="mt-2 leading-7 text-slate-600 dark:text-slate-400">
+                                Every piece is checked for stitching, finishing,
+                                colour, and overall quality before dispatch.
+                            </p>
+                        </div>
+
+                    </div>
+
                 </div>
-
-                <h3 class="mt-5 text-xl font-bold text-slate-900 dark:text-white">
-                    Premium Quality
-                </h3>
-
-                <p class="mt-3 text-sm leading-6 text-slate-600 dark:text-slate-400">
-                    Every product is carefully crafted using premium materials for lasting comfort.
-                </p>
 
             </div>
 
-            <!-- Card -->
-            <div class="group rounded-3xl border border-slate-200 bg-white p-6 shadow-md transition duration-300 hover:-translate-y-2 hover:border-rose-500 hover:shadow-xl dark:border-slate-800 dark:bg-slate-900">
 
-                <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-rose-100 text-rose-600 transition group-hover:bg-rose-600 group-hover:text-white">
-                    <i class="fa-solid fa-truck-fast text-xl"></i>
+            <!-- Right Side -->
+            <div class="space-y-6">
+
+                <!-- Main Highlight Card -->
+                <div class="relative overflow-hidden rounded-[2rem] bg-slate-900 p-8 text-white shadow-2xl sm:p-10">
+
+                    <div class="absolute -right-12 -top-12 h-48 w-48 rounded-full border-[35px] border-rose-500/20"></div>
+
+                    <div class="absolute -bottom-16 -left-16 h-52 w-52 rounded-full bg-pink-500/10"></div>
+
+
+                    <div class="relative">
+
+                        <div class="flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-br from-rose-500 to-pink-600 text-2xl shadow-lg shadow-rose-500/30">
+
+                            <i class="fa-solid fa-crown"></i>
+
+                        </div>
+
+                        <h3 class="mt-7 text-3xl font-bold">
+                            Wear Confidence. Wear Luxe.
+                        </h3>
+
+                        <p class="mt-4 leading-7 text-slate-300">
+                            Our collections bring together premium quality,
+                            flattering fits, and effortless style to help you
+                            look and feel your best.
+                        </p>
+
+
+                        <!-- Mini Benefits -->
+                        <div class="mt-7 space-y-3">
+
+                            <div class="flex items-center gap-3 rounded-xl bg-white/10 p-4">
+                                <i class="fa-solid fa-check text-rose-400"></i>
+
+                                <span class="font-medium">
+                                    Exclusive seasonal collections
+                                </span>
+                            </div>
+
+                            <div class="flex items-center gap-3 rounded-xl bg-white/10 p-4">
+                                <i class="fa-solid fa-check text-rose-400"></i>
+
+                                <span class="font-medium">
+                                    Secure shopping and easy returns
+                                </span>
+                            </div>
+
+                            <div class="flex items-center gap-3 rounded-xl bg-white/10 p-4">
+                                <i class="fa-solid fa-check text-rose-400"></i>
+
+                                <span class="font-medium">
+                                    Fast and carefully packed delivery
+                                </span>
+                            </div>
+
+                        </div>
+
+
+                       
+
+                    </div>
+
                 </div>
 
-                <h3 class="mt-5 text-xl font-bold text-slate-900 dark:text-white">
-                    Fast Delivery
-                </h3>
 
-                <p class="mt-3 text-sm leading-6 text-slate-600 dark:text-slate-400">
-                    Reliable nationwide delivery with secure packaging and tracking.
-                </p>
+                <!-- Stats -->
+                <div class="grid grid-cols-2 gap-4">
 
-            </div>
+                    <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900">
 
-            <!-- Card -->
-            <div class="group rounded-3xl border border-slate-200 bg-white p-6 shadow-md transition duration-300 hover:-translate-y-2 hover:border-rose-500 hover:shadow-xl dark:border-slate-800 dark:bg-slate-900">
+                        <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-rose-100 text-rose-600 dark:bg-rose-900/30 dark:text-rose-400">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
 
-                <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-rose-100 text-rose-600 transition group-hover:bg-rose-600 group-hover:text-white">
-                    <i class="fa-solid fa-rotate-left text-xl"></i>
+                        <h4 class="mt-5 text-3xl font-extrabold text-slate-900 dark:text-white">
+                            15K+
+                        </h4>
+
+                        <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">
+                            Happy Customers
+                        </p>
+
+                    </div>
+
+
+                    <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900">
+
+                        <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-100 text-amber-600 dark:bg-amber-900/30 dark:text-amber-400">
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+
+                        <h4 class="mt-5 text-3xl font-extrabold text-slate-900 dark:text-white">
+                            4.9
+                        </h4>
+
+                        <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">
+                            Customer Rating
+                        </p>
+
+                    </div>
+
+
+                    <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900">
+
+                        <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-purple-100 text-purple-600 dark:bg-purple-900/30 dark:text-purple-400">
+                            <i class="fa-solid fa-shirt"></i>
+                        </div>
+
+                        <h4 class="mt-5 text-3xl font-extrabold text-slate-900 dark:text-white">
+                            500+
+                        </h4>
+
+                        <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">
+                            Fashion Styles
+                        </p>
+
+                    </div>
+
+
+                    <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900">
+
+                        <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-green-100 text-green-600 dark:bg-green-900/30 dark:text-green-400">
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+
+                        <h4 class="mt-5 text-3xl font-extrabold text-slate-900 dark:text-white">
+                            98%
+                        </h4>
+
+                        <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">
+                            Satisfaction Rate
+                        </p>
+
+                    </div>
+
                 </div>
-
-                <h3 class="mt-5 text-xl font-bold text-slate-900 dark:text-white">
-                    Easy Returns
-                </h3>
-
-                <p class="mt-3 text-sm leading-6 text-slate-600 dark:text-slate-400">
-                    Hassle-free returns and exchanges for a worry-free shopping experience.
-                </p>
-
-            </div>
-
-            <!-- Card -->
-            <div class="group rounded-3xl border border-slate-200 bg-white p-6 shadow-md transition duration-300 hover:-translate-y-2 hover:border-rose-500 hover:shadow-xl dark:border-slate-800 dark:bg-slate-900">
-
-                <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-rose-100 text-rose-600 transition group-hover:bg-rose-600 group-hover:text-white">
-                    <i class="fa-solid fa-headset text-xl"></i>
-                </div>
-
-                <h3 class="mt-5 text-xl font-bold text-slate-900 dark:text-white">
-                    24/7 Support
-                </h3>
-
-                <p class="mt-3 text-sm leading-6 text-slate-600 dark:text-slate-400">
-                    Our support team is always available to assist with your shopping needs.
-                </p>
-
-            </div>
-
-            <!-- Card -->
-            <div class="group rounded-3xl border border-slate-200 bg-white p-6 shadow-md transition duration-300 hover:-translate-y-2 hover:border-rose-500 hover:shadow-xl dark:border-slate-800 dark:bg-slate-900">
-
-                <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-rose-100 text-rose-600 transition group-hover:bg-rose-600 group-hover:text-white">
-                    <i class="fa-solid fa-shield-heart text-xl"></i>
-                </div>
-
-                <h3 class="mt-5 text-xl font-bold text-slate-900 dark:text-white">
-                    Secure Shopping
-                </h3>
-
-                <p class="mt-3 text-sm leading-6 text-slate-600 dark:text-slate-400">
-                    Shop confidently with secure payments and complete data protection.
-                </p>
-
-            </div>
-
-            <!-- Card -->
-            <div class="group rounded-3xl border border-slate-200 bg-white p-6 shadow-md transition duration-300 hover:-translate-y-2 hover:border-rose-500 hover:shadow-xl dark:border-slate-800 dark:bg-slate-900">
-
-                <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-rose-100 text-rose-600 transition group-hover:bg-rose-600 group-hover:text-white">
-                    <i class="fa-solid fa-face-smile text-xl"></i>
-                </div>
-
-                <h3 class="mt-5 text-xl font-bold text-slate-900 dark:text-white">
-                    Happy Customers
-                </h3>
-
-                <p class="mt-3 text-sm leading-6 text-slate-600 dark:text-slate-400">
-                    Thousands of satisfied customers trust Luxe Threads for premium fashion.
-                </p>
 
             </div>
 
@@ -1087,8 +1274,273 @@ class="flex items-center gap-2 rounded-full border border-slate-300 bg-white px-
     </div>
 
 </section>
-<!-- ==================== WHY CHOOSE OUR SERVICES END ==================== -->
+<!-- ==================== LUXE THREADS EXPERIENCE END ==================== -->
+<!-- ==================== WHY CHOOSE US START ==================== -->
+<section class="relative overflow-hidden bg-slate-50 py-20 dark:bg-slate-950">
 
+    <!-- Background Decorations -->
+    <div class="absolute -left-32 top-20 h-72 w-72 rounded-full bg-rose-200/40 blur-3xl dark:bg-rose-900/20"></div>
+
+    <div class="absolute -right-32 bottom-10 h-72 w-72 rounded-full bg-pink-200/40 blur-3xl dark:bg-pink-900/20"></div>
+
+
+    <div class="relative mx-auto max-w-7xl px-6 lg:px-8">
+
+        <!-- Main Layout -->
+        <div class="grid items-center gap-12 lg:grid-cols-2">
+
+            <!-- Left Content -->
+            <div>
+
+                <span class="inline-flex items-center gap-2 rounded-full border border-rose-200 bg-white px-5 py-2 text-sm font-semibold text-rose-600 shadow-sm dark:border-rose-900 dark:bg-slate-900 dark:text-rose-400">
+
+                    <i class="fa-solid fa-gem"></i>
+                    The Luxe Difference
+
+                </span>
+
+
+                <h2 class="mt-6 text-4xl font-extrabold leading-tight text-slate-900 dark:text-white sm:text-5xl">
+
+                    Fashion Designed Around
+
+                    <span class="relative inline-block text-rose-600 dark:text-rose-400">
+
+                        Your Experience
+
+                        <span class="absolute -bottom-2 left-0 h-1 w-full rounded-full bg-gradient-to-r from-rose-500 to-pink-500"></span>
+
+                    </span>
+
+                </h2>
+
+
+                <p class="mt-7 max-w-xl text-lg leading-8 text-slate-600 dark:text-slate-300">
+
+                    From carefully selected materials to dependable customer support,
+                    every detail is designed to make your shopping journey simple,
+                    secure, and memorable.
+
+                </p>
+
+
+                <!-- Feature Rows -->
+                <div class="mt-10 space-y-5">
+
+                    <!-- Feature 01 -->
+                    <div class="group flex gap-5 rounded-2xl border border-slate-200 bg-white p-5 transition duration-300 hover:border-rose-400 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900">
+
+                        <div class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-slate-900 text-sm font-bold text-white transition group-hover:bg-rose-600 dark:bg-rose-600">
+                            01
+                        </div>
+
+                        <div>
+                            <h3 class="text-lg font-bold text-slate-900 dark:text-white">
+                                Carefully Curated Collections
+                            </h3>
+
+                            <p class="mt-1 text-sm leading-6 text-slate-600 dark:text-slate-400">
+                                Every collection is selected to offer modern style,
+                                comfort, and timeless quality.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Feature 02 -->
+                    <div class="group flex gap-5 rounded-2xl border border-slate-200 bg-white p-5 transition duration-300 hover:border-rose-400 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900">
+
+                        <div class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-slate-900 text-sm font-bold text-white transition group-hover:bg-rose-600 dark:bg-rose-600">
+                            02
+                        </div>
+
+                        <div>
+                            <h3 class="text-lg font-bold text-slate-900 dark:text-white">
+                                Customer-First Service
+                            </h3>
+
+                            <p class="mt-1 text-sm leading-6 text-slate-600 dark:text-slate-400">
+                                Our dedicated team provides helpful support before,
+                                during, and after every purchase.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Feature 03 -->
+                    <div class="group flex gap-5 rounded-2xl border border-slate-200 bg-white p-5 transition duration-300 hover:border-rose-400 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900">
+
+                        <div class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-slate-900 text-sm font-bold text-white transition group-hover:bg-rose-600 dark:bg-rose-600">
+                            03
+                        </div>
+
+                        <div>
+                            <h3 class="text-lg font-bold text-slate-900 dark:text-white">
+                                Reliable Shopping Experience
+                            </h3>
+
+                            <p class="mt-1 text-sm leading-6 text-slate-600 dark:text-slate-400">
+                                Secure payments, transparent delivery updates, and
+                                simple returns give you complete confidence.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Right Highlight Panel -->
+            <div class="relative">
+
+                <!-- Decorative Border -->
+                <div class="absolute -inset-4 rotate-3 rounded-[2.5rem] bg-gradient-to-br from-rose-500 to-pink-600 opacity-20 blur-sm"></div>
+
+
+                <div class="relative overflow-hidden rounded-[2rem] bg-slate-900 p-8 shadow-2xl dark:border dark:border-slate-800 lg:p-10">
+
+                    <!-- Top Icon -->
+                    <div class="flex items-center justify-between">
+
+                        <div class="flex h-16 w-16 items-center justify-center rounded-2xl bg-rose-500 text-2xl text-white shadow-lg shadow-rose-500/30">
+
+                            <i class="fa-solid fa-crown"></i>
+
+                        </div>
+
+                        <span class="rounded-full border border-white/20 px-4 py-2 text-xs font-semibold uppercase tracking-widest text-white/70">
+                            Since 2018
+                        </span>
+
+                    </div>
+
+
+                    <h3 class="mt-8 text-3xl font-bold text-white">
+                        More Than Fashion
+                    </h3>
+
+                    <p class="mt-4 leading-7 text-slate-300">
+                        We create a complete premium experience where quality,
+                        confidence, and personal style come together.
+                    </p>
+
+
+                    <!-- Benefits -->
+                    <div class="mt-8 space-y-4">
+
+                        <div class="flex items-center gap-4 rounded-xl bg-white/10 p-4 backdrop-blur-sm">
+
+                            <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-rose-500 text-white">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+
+                            <div>
+                                <h4 class="font-semibold text-white">
+                                    Quality Checked Products
+                                </h4>
+
+                                <p class="text-xs text-slate-400">
+                                    Inspected before every shipment
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="flex items-center gap-4 rounded-xl bg-white/10 p-4 backdrop-blur-sm">
+
+                            <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-rose-500 text-white">
+                                <i class="fa-solid fa-box-open"></i>
+                            </div>
+
+                            <div>
+                                <h4 class="font-semibold text-white">
+                                    Premium Packaging
+                                </h4>
+
+                                <p class="text-xs text-slate-400">
+                                    Beautifully packed and securely delivered
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="flex items-center gap-4 rounded-xl bg-white/10 p-4 backdrop-blur-sm">
+
+                            <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-rose-500 text-white">
+                                <i class="fa-solid fa-heart"></i>
+                            </div>
+
+                            <div>
+                                <h4 class="font-semibold text-white">
+                                    Made for Every Style
+                                </h4>
+
+                                <p class="text-xs text-slate-400">
+                                    Collections for every occasion
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Statistics -->
+                    <div class="mt-8 grid grid-cols-3 gap-3 border-t border-white/10 pt-8 text-center">
+
+                        <div>
+                            <h4 class="text-2xl font-extrabold text-white">
+                                15K+
+                            </h4>
+
+                            <p class="mt-1 text-xs text-slate-400">
+                                Customers
+                            </p>
+                        </div>
+
+
+                        <div class="border-x border-white/10">
+                            <h4 class="text-2xl font-extrabold text-white">
+                                4.9
+                            </h4>
+
+                            <p class="mt-1 text-xs text-slate-400">
+                                Rating
+                            </p>
+                        </div>
+
+
+                        <div>
+                            <h4 class="text-2xl font-extrabold text-white">
+                                98%
+                            </h4>
+
+                            <p class="mt-1 text-xs text-slate-400">
+                                Satisfaction
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                   
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ==================== WHY CHOOSE US END ==================== -->
 
 
 <!--==================== FOOTER START ====================-->
